@@ -371,6 +371,16 @@ footer.site-footer {
 footer.site-footer a { color: var(--gold); }
 
 @media (max-width: 720px) {
+  /* Phones: keep the header from eating the screen, and make content compact */
+  .site-header { position: static; }
+  .site-header .wrap { padding-top: 8px; padding-bottom: 8px; gap: 6px; }
+  .logo { font-size: 1.05rem; }
+  .deva { font-size: 1.2rem; line-height: 1.8; }
+  .tiles { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .tiles .tile { padding: 16px; }
+  .tiles .tile .ic { font-size: 1.8rem; }
+  .tiles .tile h3 { font-size: 1.05rem; }
+  .tiles .tile p { font-size: 0.85rem; line-height: 1.45; }
   .today { grid-template-columns: 1fr; }
   .hero h1 { font-size: 1.8rem; }
   .om { font-size: 3.6rem; }
