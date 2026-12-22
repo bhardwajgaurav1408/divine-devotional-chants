@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jaap Counter 108 | Online Mala Counter | Divine Devotional Chants</title>
+  <meta name="description" content="Free online jaap counter for 108 mantra repetitions. Tap to count, track rounds, and chant with a calm night mode.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/common.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">🪔 Divine Devotional Chants</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="jaap.html" aria-current="page">Jaap Counter</a>
+      <a href="mantras.html">Mantras</a>
+      <button class="theme-btn" id="theme-btn" type="button">🌙 Night</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <h2>जाप काउंटर · Jaap Counter 📿</h2>
+    <p class="sub">Tap the circle once for each repetition. 108 taps make one mala.</p>
+
+    <div class="counter-box card">
+      <label for="mantra-select" class="sub">Choose your mantra</label><br>
+      <select id="mantra-select" aria-label="Choose mantra"></select>
+      <div class="mantra-line" id="mantra-line"></div>
+
+      <button class="tap" id="tap" type="button" aria-label="Tap to count one repetition">
+        <span class="num" id="count">0</span>
+        <span class="of">of 108</span>
+      </button>
+
+      <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+
+      <div class="stats">
+        <div class="stat"><b id="rounds">0</b><span>Malas today</span></div>
+        <div class="stat"><b id="total">0</b><span>Total today</span></div>
+      </div>
+
+      <div>
+        <button class="small-btn" id="undo" type="button">↩ Undo</button>
+        <button class="small-btn" id="reset" type="button">Reset today</button>
+        <button class="small-btn" id="vibe" type="button">📳 Vibrate: on</button>
+      </div>
+      <p class="sub" style="margin-top:12px">Your count is saved only on this device. Nothing is sent anywhere.</p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 Divine Devotional Chants · <a href="https://www.youtube.com/@DivinedevotionalChants" target="_blank" rel="noopener noreferrer">YouTube channel</a></p>
+  </div>
+</footer>
+
+<script src="js/mantras-data.js"></script>
+<script src="js/jaap.js"></script>
+</body>
+</html>
