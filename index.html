@@ -12,6 +12,7 @@
   <meta property="og:description" content="Daily mantra, jaap counter, mantra meanings and devotional kirtan videos.">
   <meta property="og:url" content="https://bhardwajgaurav1408.github.io/divine-devotional-chants/">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/i18n.js"></script>
   <script src="js/common.js"></script>
 </head>
 <body>
@@ -20,9 +21,10 @@
   <div class="wrap">
     <a class="logo" href="index.html">🪔 Divine Devotional Chants</a>
     <nav>
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="jaap.html">Jaap Counter</a>
-      <a href="mantras.html">Mantras</a>
+      <a href="index.html" aria-current="page" data-i18n="nav.home">Home</a>
+      <a href="jaap.html" data-i18n="nav.jaap">Jaap Counter</a>
+      <a href="mantras.html" data-i18n="nav.mantras">Mantras</a>
+      <button class="theme-btn" id="lang-btn" type="button" title="भाषा बदलें">हिन्दी</button>
       <button class="theme-btn" id="theme-btn" type="button">🌙 Night</button>
     </nav>
   </div>
@@ -31,54 +33,61 @@
 <section class="hero">
   <div class="wrap">
     <div class="om" aria-hidden="true">ॐ</div>
-    <h1>हर दिन एक मंत्र, मन को शांति</h1>
-    <p>Daily mantra, a simple jaap counter, mantra meanings, and soulful kirtan. Take a calm minute for yourself.</p>
-    <a class="btn btn-gold" href="#today">Today's mantra 🌅</a>
-    <a class="btn btn-ghost" href="jaap.html">Start jaap 📿</a>
+    <div class="date-pill" id="date-pill" aria-live="polite"></div>
+    <h1 data-i18n="hero.h1">हर दिन एक मंत्र, मन को शांति</h1>
+    <p data-i18n="hero.p">Daily mantra, a simple jaap counter, mantra meanings, and soulful kirtan. Take a calm minute for yourself.</p>
+    <a class="btn btn-gold" href="#today" data-i18n="hero.btn1">Today's mantra 🌅</a>
+    <a class="btn btn-ghost" href="jaap.html" data-i18n="hero.btn2">Start jaap 📿</a>
   </div>
 </section>
 
 <main>
   <div class="wrap">
 
+    <section id="panchang">
+      <h2 data-i18n="pan.h">Today's Panchang</h2>
+      <p class="sub" data-i18n="pan.sub">For New Delhi (Delhi NCR) · Indian Standard Time</p>
+      <div class="card panchang" id="panchang-box"><p class="empty">Loading…</p></div>
+    </section>
+
     <section id="today">
-      <h2>आज का मंत्र · Today's Mantra</h2>
-      <p class="sub">A new one each day. Press play, close your eyes, and listen.</p>
+      <h2 data-i18n="today.h">आज का मंत्र · Today's Mantra</h2>
+      <p class="sub" data-i18n="today.sub">A new one each day. Press play, close your eyes, and listen.</p>
       <div class="today" id="today-box">
-        <p class="empty">Loading today's mantra…</p>
+        <p class="empty" data-i18n="today.loading">Loading today's mantra…</p>
       </div>
     </section>
 
     <section>
-      <h2>Explore</h2>
-      <p class="sub">Simple tools and pages for your daily practice.</p>
+      <h2 data-i18n="explore.h">Explore</h2>
+      <p class="sub" data-i18n="explore.sub">Simple tools and pages for your daily practice.</p>
       <div class="grid tiles">
-        <a class="tile t1" href="jaap.html"><span class="ic">📿</span><h3>Jaap Counter</h3><p>Tap to count 108. Rounds are saved on your phone.</p></a>
-        <a class="tile t2" href="mantras.html"><span class="ic">🕉️</span><h3>Mantras & Meanings</h3><p>Devanagari text, Roman reading and a simple meaning.</p></a>
-        <a class="tile t3" href="#sleep"><span class="ic">🌙</span><h3>Sleep & Calm</h3><p>Night prayers and soft mantras for rest.</p></a>
-        <a class="tile t4" href="#morning"><span class="ic">🌅</span><h3>Morning Kirtan</h3><p>Start your day with bhajans and mantra mala.</p></a>
+        <a class="tile t1" href="jaap.html"><span class="ic">📿</span><h3 data-i18n="tile.jaap">Jaap Counter</h3><p data-i18n="tile.jaap.p">Tap to count 108. Rounds are saved on your phone.</p></a>
+        <a class="tile t2" href="mantras.html"><span class="ic">🕉️</span><h3 data-i18n="tile.mantras">Mantras & Meanings</h3><p data-i18n="tile.mantras.p">Devanagari text, Roman reading and a simple meaning.</p></a>
+        <a class="tile t3" href="#sleep"><span class="ic">🌙</span><h3 data-i18n="tile.sleep">Sleep & Calm</h3><p data-i18n="tile.sleep.p">Night prayers and soft mantras for rest.</p></a>
+        <a class="tile t4" href="#morning"><span class="ic">🌅</span><h3 data-i18n="tile.morning">Morning Kirtan</h3><p data-i18n="tile.morning.p">Start your day with bhajans and mantra mala.</p></a>
       </div>
     </section>
 
     <section id="latest">
-      <h2>Latest Videos</h2>
+      <h2 data-i18n="latest.h">Latest Videos</h2>
       <p class="sub" id="videos-updated"></p>
-      <div class="chips" id="filter-chips" role="group" aria-label="Filter videos"></div>
+      <div class="chips" id="filter-chips" role="group" aria-label="Filter videos" data-i18n-aria="chip.aria"></div>
       <div class="grid" id="video-grid"></div>
     </section>
 
     <section id="signup">
       <div class="card signup">
-        <h2>नया मंत्र सीधे आपके इनबॉक्स में 📬</h2>
-        <p class="sub">A short note when a new video or mantra goes live. No spam. Leave anytime.</p>
+        <h2 data-i18n="signup.h">नया मंत्र सीधे आपके इनबॉक्स में 📬</h2>
+        <p class="sub" data-i18n="signup.sub">A short note when a new video or mantra goes live. No spam. Leave anytime.</p>
         <form id="signup-form" novalidate>
           <div class="row">
-            <label for="signup-email" class="hp">Email address</label>
-            <input id="signup-email" type="email" placeholder="your@email.com" autocomplete="email" aria-label="Email address" required>
-            <button class="btn btn-gold" type="submit">Notify me 🔔</button>
+            <label for="signup-email" class="hp" data-i18n="signup.email">Email address</label>
+            <input id="signup-email" type="email" placeholder="your@email.com" data-i18n-ph="signup.ph" autocomplete="email" aria-label="Email address" data-i18n-aria="signup.email" required>
+            <button class="btn btn-gold" type="submit" data-i18n="signup.btn">Notify me 🔔</button>
           </div>
           <input class="hp" type="text" id="signup-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <label class="consent"><input type="checkbox" id="signup-consent"> I agree to receive emails from Divine Devotional Chants. Read the <a href="privacy.html">privacy page</a>.</label>
+          <label class="consent"><input type="checkbox" id="signup-consent"> <span data-i18n-html="signup.consent">I agree to receive emails from Divine Devotional Chants. Read the <a href="privacy.html">privacy page</a>.</span></label>
           <p id="signup-msg" class="signup-msg" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -86,9 +95,9 @@
 
     <section>
       <div class="panel">
-        <h2>Join the family 🙏</h2>
-        <p>Subscribe on YouTube for new bhajans, mantras and kirtan every week.</p>
-        <a class="btn btn-red" href="https://www.youtube.com/@DivinedevotionalChants" target="_blank" rel="noopener noreferrer">▶ Subscribe on YouTube</a>
+        <h2 data-i18n="join.h">Join the family 🙏</h2>
+        <p data-i18n="join.p">Subscribe on YouTube for new bhajans, mantras and kirtan every week.</p>
+        <a class="btn btn-red" href="https://www.youtube.com/@DivinedevotionalChants" target="_blank" rel="noopener noreferrer" data-i18n="join.btn">▶ Subscribe on YouTube</a>
       </div>
     </section>
 
@@ -97,12 +106,13 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>&copy; 2026 Divine Devotional Chants · <a href="https://www.youtube.com/@DivinedevotionalChants" target="_blank" rel="noopener noreferrer">YouTube channel</a> · <a href="privacy.html">Privacy</a></p>
-    <p>Shared in the spirit of faith and tradition. Not medical or professional advice.</p>
+    <p>&copy; 2026 Divine Devotional Chants · <a href="https://www.youtube.com/@DivinedevotionalChants" target="_blank" rel="noopener noreferrer" data-i18n="foot.yt">YouTube channel</a> · <a href="privacy.html" data-i18n="foot.privacy">Privacy</a></p>
+    <p data-i18n="foot.note">Shared in the spirit of faith and tradition. Not medical or professional advice.</p>
   </div>
 </footer>
 
 <script src="js/config.js"></script>
+<script src="js/panchang.js"></script>
 <script src="js/home.js"></script>
 <script src="js/signup.js"></script>
 </body>

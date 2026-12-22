@@ -244,6 +244,40 @@ h2 { text-align: center; font-size: 1.7rem; margin: 0 0 8px; color: var(--maroon
 .chip:hover { border-color: var(--saffron); }
 .chip.on { background: var(--saffron); border-color: var(--saffron); color: #fff; }
 
+/* Date strip and Panchang */
+.date-pill {
+  display: inline-block;
+  margin: 0 0 6px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #fff3df;
+  font-weight: 700;
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+.date-pill:empty { display: none; }
+
+.panchang { padding: 18px; }
+.pan-head { text-align: center; margin-bottom: 14px; }
+.pan-head b { display: block; font-size: 1.25rem; color: var(--maroon); }
+:root[data-theme="night"] .pan-head b { color: var(--gold); }
+.pan-head span { color: var(--muted); font-weight: 700; }
+
+.pgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.pitem {
+  background: rgba(255, 140, 26, 0.08);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 10px 12px;
+  min-width: 0;
+}
+.plabel { display: block; font-size: 0.82rem; color: var(--muted); font-weight: 700; }
+.pvalue { display: block; font-size: 1.08rem; line-height: 1.4; overflow-wrap: anywhere; }
+.psub { display: block; font-size: 0.82rem; color: var(--muted); }
+.pnote { margin: 14px 0 0; font-size: 0.82rem; color: var(--muted); text-align: center; }
+
 /* Email signup */
 .signup { max-width: 640px; margin: 0 auto; text-align: center; }
 .signup h2 { margin-bottom: 6px; }
@@ -407,6 +441,10 @@ footer.site-footer a { color: var(--gold); }
   .site-header { position: static; }
   .site-header .wrap { padding-top: 8px; padding-bottom: 8px; gap: 6px; }
   .logo { font-size: 1.05rem; }
+  nav a, .theme-btn { padding-left: 10px; padding-right: 10px; font-size: 0.92rem; }
+  .date-pill { font-size: 0.88rem; padding: 5px 12px; }
+  .panchang { padding: 14px; }
+  .pgrid { grid-template-columns: 1fr 1fr; gap: 10px; }
   .deva { font-size: 1.2rem; line-height: 1.8; }
   .tiles { grid-template-columns: 1fr 1fr; gap: 12px; }
   .tiles .tile { padding: 16px; }

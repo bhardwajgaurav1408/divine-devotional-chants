@@ -1,15 +1,13 @@
 // Home page: today's mantra and latest videos, loaded from data/videos.json.
 (function () {
+  var t = window.t;
   var todayBox = document.getElementById("today-box");
   var grid = document.getElementById("video-grid");
   var updated = document.getElementById("videos-updated");
   var chips = document.getElementById("filter-chips");
 
-  var FILTERS = {
-    all: "All",
-    morning: "🌅 Morning Kirtan",
-    sleep: "🌙 Sleep & Calm"
-  };
+  var FILTER_KEYS = ["all", "morning", "sleep"];
+  var lastData = null;
 
   // Group videos by keywords in the title. Morning is checked first, so a
   // "Morning Meditation" video appears under Morning, not Sleep & Calm.
@@ -28,7 +26,7 @@
   // Click-to-play: nothing from YouTube loads until the visitor presses play.
   function player(id, title) {
     return (
-      '<button class="thumb" type="button" data-id="' + esc(id) + '" aria-label="Play: ' + esc(title) + '">' +
+      '<button class="thumb" type="button" data-id="' + esc(id) + '" aria-label="' + esc(t("video.play", { title: title })) + '">' +
         '<img src="' + thumb(id) + '" alt="" loading="lazy">' +
         '<span class="play" aria-hidden="true">▶</span>' +
       "</button>"
@@ -56,10 +54,10 @@
   var current = "all";
 
   function drawChips() {
-    chips.innerHTML = Object.keys(FILTERS).map(function (key) {
+    chips.innerHTML = FILTER_KEYS.map(function (key) {
       var on = key === current;
       return '<button type="button" class="chip' + (on ? " on" : "") + '" data-filter="' + key + '" aria-pressed="' + on + '">' +
-        FILTERS[key] + "</button>";
+        esc(t("chip." + key)) + "</button>";
     }).join("");
   }
 
@@ -69,7 +67,7 @@
       : items.filter(function (v) { return category(v) === current; });
 
     if (!list.length) {
-      grid.innerHTML = '<p class="empty">No videos in this group yet. New ones appear here automatically.</p>';
+      grid.innerHTML = '<p class="empty">' + esc(t("video.empty")) + "</p>";
       return;
     }
 
@@ -77,14 +75,14 @@
       return (
         '<div class="video">' + player(v.id, v.title) +
           '<div class="info"><h3>' + esc(v.title) + "</h3>" +
-          '<a class="tag" href="' + watchUrl(v.id) + '" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></div>' +
+          '<a class="tag" href="' + watchUrl(v.id) + '" target="_blank" rel="noopener noreferrer">' + esc(t("video.watch")) + "</a></div>" +
         "</div>"
       );
     }).join("");
   }
 
   function setFilter(key, scroll) {
-    if (!FILTERS[key]) key = "all";
+    if (FILTER_KEYS.indexOf(key) < 0) key = "all";
     current = key;
     drawChips();
     drawGrid();
@@ -106,13 +104,14 @@
   }
   window.addEventListener("hashchange", fromHash);
 
-  function render(data) {
+  function render(data, first) {
+    lastData = data;
     var all = (data && data.items) || [];
     // Show full videos here; Shorts live on the YouTube channel.
     items = all.filter(function (v) { return !/#shorts/i.test(v.title); });
     if (!items.length) items = all;
     if (!items.length) {
-      todayBox.innerHTML = '<p class="empty">No videos yet. Check back soon.</p>';
+      todayBox.innerHTML = '<p class="empty">' + esc(t("today.none")) + "</p>";
       return;
     }
 
@@ -120,26 +119,29 @@
     todayBox.innerHTML =
       '<div class="video">' + player(pick.id, pick.title) + "</div>" +
       "<div>" +
-        '<span class="label">आज का मंत्र</span>' +
+        '<span class="label">' + esc(t("today.label")) + "</span>" +
         "<h3>" + esc(pick.title) + "</h3>" +
-        '<p>Take a quiet minute. Sit comfortably, breathe slowly, and listen or chant along.</p>' +
-        '<a class="btn btn-gold" href="jaap.html">📿 Count your jaap</a> ' +
-        '<a href="' + watchUrl(pick.id) + '" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>' +
+        "<p>" + esc(t("today.text")) + "</p>" +
+        '<a class="btn btn-gold" href="jaap.html">' + esc(t("today.count")) + "</a> " +
+        '<a href="' + watchUrl(pick.id) + '" target="_blank" rel="noopener noreferrer">' + esc(t("today.yt")) + "</a>" +
       "</div>";
 
     updated.textContent = data.updated && data.updated !== "seed"
-      ? "Updated automatically from the channel · " + data.updated
+      ? t("latest.updated") + data.updated
       : "";
 
     drawChips();
     drawGrid();
-    fromHash();
+    if (first) fromHash();
   }
 
   fetch("data/videos.json", { cache: "no-store" })
     .then(function (r) { return r.json(); })
-    .then(render)
+    .then(function (data) { render(data, true); })
     .catch(function () {
-      todayBox.innerHTML = '<p class="empty">Videos could not load. Please visit our <a href="' + esc(window.CHANNEL_URL) + '">YouTube channel</a>.</p>';
+      todayBox.innerHTML = '<p class="empty">' + t("today.fail", { url: esc(window.CHANNEL_URL) }) + "</p>";
     });
+
+  // Redraw the text we create ourselves when the language changes.
+  document.addEventListener("langchange", function () { if (lastData) render(lastData, false); });
 })();

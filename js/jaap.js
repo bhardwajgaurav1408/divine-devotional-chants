@@ -53,15 +53,17 @@
     elRounds.textContent = state.rounds;
     elTotal.textContent = state.rounds * GOAL + state.count;
     elBar.style.width = (state.count / GOAL * 100) + "%";
-    elVibe.textContent = "📳 Vibrate: " + (state.vibrate ? "on" : "off");
+    elVibe.textContent = window.t(state.vibrate ? "jaap.vibe.on" : "jaap.vibe.off");
     var m = currentMantra();
     elLine.textContent = m ? m.hindi : "";
   }
 
+  function mantraName(m) { return window.LANG === "hi" ? m.hindi : m.name; }
+
   mantras.forEach(function (m) {
     var opt = document.createElement("option");
     opt.value = m.id;
-    opt.textContent = m.name;
+    opt.textContent = mantraName(m);
     elSelect.appendChild(opt);
   });
 
@@ -97,7 +99,7 @@
   });
 
   document.getElementById("reset").addEventListener("click", function () {
-    if (!window.confirm("Reset today's count to zero?")) return;
+    if (!window.confirm(window.t("jaap.confirm"))) return;
     state.count = 0;
     state.rounds = 0;
     last = null;
@@ -107,6 +109,13 @@
   elVibe.addEventListener("click", function () {
     state.vibrate = !state.vibrate;
     save(); draw();
+  });
+
+  document.addEventListener("langchange", function () {
+    for (var i = 0; i < elSelect.options.length; i++) {
+      elSelect.options[i].textContent = mantraName(mantras[i]);
+    }
+    draw();
   });
 
   save();

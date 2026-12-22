@@ -7,6 +7,7 @@
   <meta name="description" content="How Divine Devotional Chants handles your email address and visits.">
   <link rel="canonical" href="https://bhardwajgaurav1408.github.io/divine-devotional-chants/privacy.html">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/i18n.js"></script>
   <script src="js/common.js"></script>
 </head>
 <body>
@@ -15,9 +16,10 @@
   <div class="wrap">
     <a class="logo" href="index.html">🪔 Divine Devotional Chants</a>
     <nav>
-      <a href="index.html">Home</a>
-      <a href="jaap.html">Jaap Counter</a>
-      <a href="mantras.html">Mantras</a>
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="jaap.html" data-i18n="nav.jaap">Jaap Counter</a>
+      <a href="mantras.html" data-i18n="nav.mantras">Mantras</a>
+      <button class="theme-btn" id="lang-btn" type="button" title="भाषा बदलें">हिन्दी</button>
       <button class="theme-btn" id="theme-btn" type="button">🌙 Night</button>
     </nav>
   </div>
@@ -25,40 +27,40 @@
 
 <main>
   <div class="wrap">
-    <h2>Privacy</h2>
-    <p class="sub">Last updated: 22 December 2026</p>
+    <h2 data-i18n="priv.h">Privacy</h2>
+    <p class="sub" data-i18n="priv.updated">Last updated: 22 December 2026</p>
 
     <article class="card prose">
-      <h3>What we collect</h3>
-      <p><strong>Email address, only if you choose to sign up.</strong> We ask for nothing else: no name, phone number or location.</p>
+      <h3 data-i18n="priv.collect.h">What we collect</h3>
+      <p data-i18n-html="priv.collect.p"><strong>Email address, only if you choose to sign up.</strong> We ask for nothing else: no name, phone number or location.</p>
 
-      <h3>Why we collect it</h3>
-      <p>To send you a short note when a new video or mantra is published. We do not sell or share your email address, and we do not use it for anything else.</p>
+      <h3 data-i18n="priv.why.h">Why we collect it</h3>
+      <p data-i18n-html="priv.why.p">To send you a short note when a new video or mantra is published. We do not sell or share your email address, and we do not use it for anything else.</p>
 
-      <h3>Where it is stored</h3>
-      <p>Your email address is stored in a Google Form and Google Sheet owned by this channel, so it is handled under Google's own privacy and security terms.</p>
+      <h3 data-i18n="priv.where.h">Where it is stored</h3>
+      <p data-i18n-html="priv.where.p">Your email address is stored in a Google Form and Google Sheet owned by this channel, so it is handled under Google's own privacy and security terms.</p>
 
-      <h3>Your choices</h3>
-      <p>You can ask us at any time to delete your email address or to stop sending emails. Contact us through the comments on our <a href="https://www.youtube.com/@DivinedevotionalChants" target="_blank" rel="noopener noreferrer">YouTube channel</a> and we will remove you promptly.</p>
+      <h3 data-i18n="priv.choices.h">Your choices</h3>
+      <p data-i18n-html="priv.choices.p">You can ask us at any time to delete your email address or to stop sending emails. Contact us through the comments on our <a href="https://www.youtube.com/@DivinedevotionalChants" target="_blank" rel="noopener noreferrer">YouTube channel</a> and we will remove you promptly.</p>
 
-      <h3>Jaap counter</h3>
-      <p>Your jaap count, chosen mantra and day or night theme are saved only inside your own browser on your own device. They are never sent to us.</p>
+      <h3 data-i18n="priv.jaap.h">Jaap counter</h3>
+      <p data-i18n-html="priv.jaap.p">Your jaap count, chosen mantra and day or night theme are saved only inside your own browser on your own device. They are never sent to us.</p>
 
-      <h3>Videos</h3>
-      <p>Videos play from YouTube only after you press play, using YouTube's privacy-enhanced player. YouTube's own privacy policy applies to videos you play.</p>
+      <h3 data-i18n="priv.videos.h">Videos</h3>
+      <p data-i18n-html="priv.videos.p">Videos play from YouTube only after you press play, using YouTube's privacy-enhanced player. YouTube's own privacy policy applies to videos you play.</p>
 
-      <h3>Hosting</h3>
-      <p>This site is hosted on GitHub Pages. GitHub may keep standard server logs, such as IP addresses, under its own privacy statement.</p>
+      <h3 data-i18n="priv.host.h">Hosting</h3>
+      <p data-i18n-html="priv.host.p">This site is hosted on GitHub Pages. GitHub may keep standard server logs, such as IP addresses, under its own privacy statement.</p>
 
-      <h3>Changes</h3>
-      <p>If this page changes, the date above will change too.</p>
+      <h3 data-i18n="priv.changes.h">Changes</h3>
+      <p data-i18n-html="priv.changes.p">If this page changes, the date above will change too.</p>
     </article>
   </div>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>&copy; 2026 Divine Devotional Chants · <a href="index.html">Home</a> · <a href="https://www.youtube.com/@DivinedevotionalChants" target="_blank" rel="noopener noreferrer">YouTube channel</a></p>
+    <p>&copy; 2026 Divine Devotional Chants · <a href="index.html" data-i18n="nav.home">Home</a> · <a href="https://www.youtube.com/@DivinedevotionalChants" target="_blank" rel="noopener noreferrer" data-i18n="foot.yt">YouTube channel</a></p>
   </div>
 </footer>
 

@@ -12,6 +12,7 @@
   <meta property="og:description" content="Free online jaap counter for 108 mantra repetitions. Tap to count and track your malas.">
   <meta property="og:url" content="https://bhardwajgaurav1408.github.io/divine-devotional-chants/jaap.html">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/i18n.js"></script>
   <script src="js/common.js"></script>
 </head>
 <body>
@@ -20,9 +21,10 @@
   <div class="wrap">
     <a class="logo" href="index.html">🪔 Divine Devotional Chants</a>
     <nav>
-      <a href="index.html">Home</a>
-      <a href="jaap.html" aria-current="page">Jaap Counter</a>
-      <a href="mantras.html">Mantras</a>
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="jaap.html" aria-current="page" data-i18n="nav.jaap">Jaap Counter</a>
+      <a href="mantras.html" data-i18n="nav.mantras">Mantras</a>
+      <button class="theme-btn" id="lang-btn" type="button" title="भाषा बदलें">हिन्दी</button>
       <button class="theme-btn" id="theme-btn" type="button">🌙 Night</button>
     </nav>
   </div>
@@ -30,39 +32,39 @@
 
 <main>
   <div class="wrap">
-    <h2>जाप काउंटर · Jaap Counter 📿</h2>
-    <p class="sub">Tap the circle once for each repetition. 108 taps make one mala.</p>
+    <h2 data-i18n="jaap.h">जाप काउंटर · Jaap Counter 📿</h2>
+    <p class="sub" data-i18n="jaap.sub">Tap the circle once for each repetition. 108 taps make one mala.</p>
 
     <div class="counter-box card">
-      <label for="mantra-select" class="sub">Choose your mantra</label><br>
+      <label for="mantra-select" class="sub" data-i18n="jaap.choose">Choose your mantra</label><br>
       <select id="mantra-select" aria-label="Choose mantra"></select>
       <div class="mantra-line" id="mantra-line"></div>
 
-      <button class="tap" id="tap" type="button" aria-label="Tap to count one repetition">
+      <button class="tap" id="tap" type="button" aria-label="Tap to count one repetition" data-i18n-aria="jaap.tap">
         <span class="num" id="count">0</span>
-        <span class="of">of 108</span>
+        <span class="of" data-i18n="jaap.of">of 108</span>
       </button>
 
       <div class="progress" aria-hidden="true"><i id="bar"></i></div>
 
       <div class="stats">
-        <div class="stat"><b id="rounds">0</b><span>Malas today</span></div>
-        <div class="stat"><b id="total">0</b><span>Total today</span></div>
+        <div class="stat"><b id="rounds">0</b><span data-i18n="jaap.malas">Malas today</span></div>
+        <div class="stat"><b id="total">0</b><span data-i18n="jaap.total">Total today</span></div>
       </div>
 
       <div>
-        <button class="small-btn" id="undo" type="button">↩ Undo</button>
-        <button class="small-btn" id="reset" type="button">Reset today</button>
+        <button class="small-btn" id="undo" type="button" data-i18n="jaap.undo">↩ Undo</button>
+        <button class="small-btn" id="reset" type="button" data-i18n="jaap.reset">Reset today</button>
         <button class="small-btn" id="vibe" type="button">📳 Vibrate: on</button>
       </div>
-      <p class="sub" style="margin-top:12px">Your count is saved only on this device. Nothing is sent anywhere.</p>
+      <p class="sub" style="margin-top:12px" data-i18n="jaap.note">Your count is saved only on this device. Nothing is sent anywhere.</p>
     </div>
   </div>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>&copy; 2026 Divine Devotional Chants · <a href="https://www.youtube.com/@DivinedevotionalChants" target="_blank" rel="noopener noreferrer">YouTube channel</a></p>
+    <p>&copy; 2026 Divine Devotional Chants · <a href="https://www.youtube.com/@DivinedevotionalChants" target="_blank" rel="noopener noreferrer" data-i18n="foot.yt">YouTube channel</a></p>
   </div>
 </footer>
 

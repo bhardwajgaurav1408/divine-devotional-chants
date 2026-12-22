@@ -10,13 +10,18 @@
   var btn = form.querySelector("button[type=submit]");
   var cfg = window.SIGNUP || {};
 
-  function say(text, ok) {
-    msg.textContent = text;
+  var shown = null; // key of the message on screen, so it can be re-translated
+  function say(key, ok) {
+    shown = { key: key, ok: ok };
+    msg.textContent = window.t(key);
     msg.className = "signup-msg " + (ok ? "ok" : "bad");
   }
+  document.addEventListener("langchange", function () {
+    if (shown) say(shown.key, shown.ok);
+  });
 
   try {
-    if (localStorage.getItem("signed_up") === "1") say("Thank you! You are on the list. 🙏", true);
+    if (localStorage.getItem("signed_up") === "1") say("signup.ok", true);
   } catch (e) {}
 
   form.addEventListener("submit", function (e) {
@@ -24,19 +29,19 @@
 
     var value = email.value.trim();
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value)) {
-      say("Please enter a valid email address.", false);
+      say("signup.bad", false);
       email.focus();
       return;
     }
     if (!consent.checked) {
-      say("Please tick the box to agree to receive emails.", false);
+      say("signup.noconsent", false);
       return;
     }
     // Bots tend to fill hidden fields. Pretend it worked, send nothing.
-    if (honey.value) { say("Thank you! You are on the list. 🙏", true); return; }
+    if (honey.value) { say("signup.ok", true); return; }
 
     if (!cfg.action || !cfg.field) {
-      say("Signup is opening soon. Please check back shortly.", false);
+      say("signup.soon", false);
       return;
     }
 
@@ -48,13 +53,13 @@
     // so we treat a finished request as success.
     fetch(cfg.action, { method: "POST", mode: "no-cors", body: body })
       .then(function () {
-        say("Thank you! You are on the list. 🙏", true);
+        say("signup.ok", true);
         email.value = "";
         consent.checked = false;
         try { localStorage.setItem("signed_up", "1"); } catch (err) {}
       })
       .catch(function () {
-        say("Sorry, something went wrong. Please try again in a moment.", false);
+        say("signup.err", false);
       })
       .then(function () { btn.disabled = false; });
   });
