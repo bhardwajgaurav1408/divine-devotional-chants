@@ -227,6 +227,23 @@ h2 { text-align: center; font-size: 1.7rem; margin: 0 0 8px; color: var(--maroon
   border-radius: 999px;
 }
 
+/* Video filter chips */
+.chips { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin: 0 0 22px; }
+
+.chip {
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 2px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+}
+
+.chip:hover { border-color: var(--saffron); }
+.chip.on { background: var(--saffron); border-color: var(--saffron); color: #fff; }
+
 /* Quick links */
 .tile {
   display: block;
