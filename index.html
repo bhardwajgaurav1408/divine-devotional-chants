@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Divine Devotional Chants | मंत्र, कीर्तन और भजन</title>
   <meta name="description" content="Daily mantra, jaap counter, mantra meanings and devotional kirtan videos. Hare Krishna, Ram Naam, morning and night prayers.">
+  <link rel="canonical" href="https://bhardwajgaurav1408.github.io/divine-devotional-chants/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Divine Devotional Chants">
+  <meta property="og:title" content="Divine Devotional Chants | मंत्र, कीर्तन और भजन">
+  <meta property="og:description" content="Daily mantra, jaap counter, mantra meanings and devotional kirtan videos.">
+  <meta property="og:url" content="https://bhardwajgaurav1408.github.io/divine-devotional-chants/">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/common.js"></script>
 </head>
@@ -61,6 +67,23 @@
       <div class="grid" id="video-grid"></div>
     </section>
 
+    <section id="signup">
+      <div class="card signup">
+        <h2>नया मंत्र सीधे आपके इनबॉक्स में 📬</h2>
+        <p class="sub">A short note when a new video or mantra goes live. No spam. Leave anytime.</p>
+        <form id="signup-form" novalidate>
+          <div class="row">
+            <label for="signup-email" class="hp">Email address</label>
+            <input id="signup-email" type="email" placeholder="your@email.com" autocomplete="email" aria-label="Email address" required>
+            <button class="btn btn-gold" type="submit">Notify me 🔔</button>
+          </div>
+          <input class="hp" type="text" id="signup-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="consent"><input type="checkbox" id="signup-consent"> I agree to receive emails from Divine Devotional Chants. Read the <a href="privacy.html">privacy page</a>.</label>
+          <p id="signup-msg" class="signup-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
     <section>
       <div class="panel">
         <h2>Join the family 🙏</h2>
@@ -74,11 +97,13 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>&copy; 2026 Divine Devotional Chants · <a href="https://www.youtube.com/@DivinedevotionalChants" target="_blank" rel="noopener noreferrer">YouTube channel</a></p>
+    <p>&copy; 2026 Divine Devotional Chants · <a href="https://www.youtube.com/@DivinedevotionalChants" target="_blank" rel="noopener noreferrer">YouTube channel</a> · <a href="privacy.html">Privacy</a></p>
     <p>Shared in the spirit of faith and tradition. Not medical or professional advice.</p>
   </div>
 </footer>
 
+<script src="js/config.js"></script>
 <script src="js/home.js"></script>
+<script src="js/signup.js"></script>
 </body>
 </html>

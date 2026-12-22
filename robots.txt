@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bhardwajgaurav1408.github.io/divine-devotional-chants/sitemap.xml
