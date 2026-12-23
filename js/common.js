@@ -1,5 +1,7 @@
 // Shared helpers: theme toggle (day / night) and small utilities.
 window.CHANNEL_URL = "https://www.youtube.com/@DivinedevotionalChants";
+// Social pages. Put a handle (like "yourname") or a full link here. Empty = not shown.
+window.SOCIAL = { instagram: "", facebook: "" };
 
 window.esc = function (text) {
   return String(text == null ? "" : text)
@@ -140,5 +142,43 @@ window.esc = function (text) {
     function draw() { items.forEach(function (i) { i[0].textContent = tr(i[1], i[2]); }); }
     draw();
     document.addEventListener("langchange", draw);
+  });
+})();
+
+
+// Social icons in the header and on the home page "Follow" panel (shown only for the handles set above).
+(function () {
+  var IG = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>';
+  var FB = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.5V14h2.8v8z"/></svg>';
+  var YT = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg>';
+
+  function link(kind, v) {
+    v = (v || "").trim();
+    if (!v) return "";
+    if (/^https?:\/\//i.test(v)) return v;
+    v = v.replace(/^@/, "");
+    return (kind === "instagram" ? "https://www.instagram.com/" : "https://www.facebook.com/") + encodeURIComponent(v);
+  }
+  var ig = link("instagram", (window.SOCIAL || {}).instagram), fb = link("facebook", (window.SOCIAL || {}).facebook);
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var nav = document.querySelector(".site-header nav");
+    if (nav) {
+      var before = nav.querySelector("#lang-btn");
+      [[ig, IG, "Instagram"], [fb, FB, "Facebook"]].forEach(function (x) {
+        if (!x[0]) return;
+        var a = document.createElement("a");
+        a.className = "nav-soc"; a.href = x[0]; a.target = "_blank"; a.rel = "noopener"; a.title = x[2];
+        a.setAttribute("aria-label", x[2]); a.innerHTML = x[1];
+        nav.insertBefore(a, before || null);
+      });
+    }
+    var box = document.getElementById("follow-links");
+    if (box) {
+      var html = '<a class="s-yt" href="' + window.CHANNEL_URL + '?sub_confirmation=1" target="_blank" rel="noopener">' + YT + "<span>YouTube</span></a>";
+      if (ig) html += '<a class="s-ig" href="' + ig + '" target="_blank" rel="noopener">' + IG + "<span>Instagram</span></a>";
+      if (fb) html += '<a class="s-fb" href="' + fb + '" target="_blank" rel="noopener">' + FB + "<span>Facebook</span></a>";
+      box.innerHTML = html;
+    }
   });
 })();

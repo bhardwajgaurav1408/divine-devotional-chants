@@ -47,7 +47,8 @@
       "signup.ok": "Thank you! You are on the list. 🙏",
       "signup.err": "Sorry, something went wrong. Please try again in a moment.",
 
-      "join.h": "Join the family 🙏", "join.p": "Subscribe on YouTube for new bhajans, mantras and kirtan every week.",
+      "join.h": "Join the family 🙏", "join.p": "Subscribe on YouTube for new bhajans, mantras and kirtan every week, and follow us on social media.",
+      "stat.m": "25+ mantras", "stat.m.s": "with meanings", "stat.p": "Daily Panchang", "stat.p.s": "for New Delhi", "stat.j": "Free jaap counter", "stat.j.s": "108-bead mala", "stat.k": "Weekly kirtan", "stat.k.s": "on YouTube",
       "join.btn": "▶ Subscribe on YouTube",
       "sub.btn": "▶ Subscribe", "share.wa": "Share on WhatsApp", "share.any": "📤 Share", "cta2.h": "Found this useful? 🙏", "cta2.p": "Share it with family and friends, and subscribe on YouTube for a new mantra or kirtan every week.", "cta.h": "Enjoyed this chant? 🙏", "cta.p": "Hear it sung, and get a new mantra or kirtan every week. Subscribe on our YouTube channel — it is free.",
 
@@ -130,7 +131,8 @@
       "signup.ok": "धन्यवाद! आप सूची में जुड़ गए हैं। 🙏",
       "signup.err": "क्षमा कीजिए, कुछ गड़बड़ हो गई। कृपया थोड़ी देर बाद फिर कोशिश कीजिए।",
 
-      "join.h": "परिवार से जुड़िए 🙏", "join.p": "हर हफ़्ते नए भजन, मंत्र और कीर्तन के लिए यूट्यूब पर सब्सक्राइब कीजिए।",
+      "join.h": "परिवार से जुड़िए 🙏",
+      "stat.m": "25+ मंत्र", "stat.m.s": "अर्थ सहित", "stat.p": "रोज़ का पंचांग", "stat.p.s": "नई दिल्ली के लिए", "stat.j": "मुफ़्त जाप काउंटर", "stat.j.s": "108 मनकों की माला", "stat.k": "साप्ताहिक कीर्तन", "stat.k.s": "यूट्यूब पर", "join.p": "हर हफ़्ते नए भजन, मंत्र और कीर्तन के लिए यूट्यूब पर सब्सक्राइब कीजिए।",
       "join.btn": "▶ यूट्यूब पर सब्सक्राइब करें",
       "sub.btn": "▶ सब्सक्राइब", "share.wa": "व्हाट्सऐप पर शेयर करें", "share.any": "📤 शेयर करें", "cta2.h": "यह पेज काम का लगा? 🙏", "cta2.p": "इसे परिवार और दोस्तों को भेजिए, और हर हफ़्ते नए मंत्र या कीर्तन के लिए YouTube पर सब्सक्राइब कीजिए।", "cta.h": "यह जाप अच्छा लगा? 🙏", "cta.p": "इसे सुनिए, और हर हफ़्ते नया मंत्र या कीर्तन पाइए। हमारे यूट्यूब चैनल को सब्सक्राइब कीजिए — यह मुफ़्त है।",
 
