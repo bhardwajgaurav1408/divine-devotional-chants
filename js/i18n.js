@@ -60,6 +60,8 @@
       "jaap.undo": "↩ Undo", "jaap.reset": "Reset today", "jaap.vibe.on": "📳 Vibrate: on", "jaap.vibe.off": "📳 Vibrate: off",
       "jaap.note": "Your count is saved only on this device. Nothing is sent anywhere.",
       "jaap.confirm": "Reset today's count to zero?", "jaap.tap": "Tap to count one repetition",
+      "jaap.share": "📿 Share my jaap on WhatsApp", "jaap.done": "🙏 Mala complete! Share it with someone who would enjoy it.",
+      "jaap.shareMsg": "🙏 Today I chanted {mantra}: {malas} mala(s), {total} jaap in all. Join me: {url}",
 
       "mantras.h": "Mantras & Meanings 🕉️", "mantras.sub": "Read, understand and chant along.",
       "mantras.note": "The meanings here are short and simple. For deeper understanding or the correct way to chant, please learn from a teacher or elder.",
@@ -141,6 +143,8 @@
       "jaap.undo": "↩ पीछे", "jaap.reset": "आज का शून्य करें", "jaap.vibe.on": "📳 कंपन: चालू", "jaap.vibe.off": "📳 कंपन: बंद",
       "jaap.note": "आपकी गिनती सिर्फ़ इसी डिवाइस में सुरक्षित रहती है। कहीं भेजी नहीं जाती।",
       "jaap.confirm": "क्या आज की गिनती शून्य कर दें?", "jaap.tap": "एक जाप गिनने के लिए टैप करें",
+      "jaap.share": "📿 मेरा जाप व्हाट्सऐप पर शेयर करें", "jaap.done": "🙏 माला पूरी हुई! किसी अपने के साथ शेयर कीजिए।",
+      "jaap.shareMsg": "🙏 आज मैंने {mantra} का जाप किया: {malas} माला, कुल {total} जाप। आप भी जपिए: {url}",
 
       "mantras.h": "मंत्र और अर्थ 🕉️", "mantras.sub": "पढ़िए, समझिए और साथ में जपिए।",
       "mantras.note": "यहाँ दिए अर्थ संक्षिप्त और सरल हैं। गहरी समझ या सही उच्चारण के लिए कृपया किसी गुरु या बड़े से सीखिए।",

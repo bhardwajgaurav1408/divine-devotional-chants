@@ -11,6 +11,9 @@
   var elSelect = document.getElementById("mantra-select");
   var elLine = document.getElementById("mantra-line");
   var elVibe = document.getElementById("vibe");
+  var elShare = document.getElementById("share-jaap");
+  var elDone = document.getElementById("mala-done");
+  var justFinished = false; // true right after a mala is completed, cleared on the next tap
 
   var mantras = window.MANTRAS || [];
 
@@ -56,6 +59,23 @@
     elVibe.textContent = window.t(state.vibrate ? "jaap.vibe.on" : "jaap.vibe.off");
     var m = currentMantra();
     elLine.textContent = m ? m.hindi : "";
+    drawShare(m);
+  }
+
+  // WhatsApp share: appears once there is something to share. The visitor chooses to send it.
+  function drawShare(m) {
+    var total = state.rounds * GOAL + state.count;
+    elShare.hidden = total === 0;
+    elDone.hidden = !justFinished;
+    if (total === 0) return;
+    var url = location.origin + "/jaap.html" + (m ? "?m=" + encodeURIComponent(m.id) : "");
+    var text = window.t("jaap.shareMsg", {
+      mantra: m ? mantraName(m) : "",
+      malas: state.rounds,
+      total: total,
+      url: url
+    });
+    elShare.href = "https://wa.me/?text=" + encodeURIComponent(text);
   }
 
   function mantraName(m) { return window.LANG === "hi" ? m.hindi : m.name; }
@@ -80,9 +100,11 @@
   elTap.addEventListener("click", function () {
     last = { count: state.count, rounds: state.rounds };
     state.count += 1;
+    justFinished = false;
     if (state.count >= GOAL) {
       state.count = 0;
       state.rounds += 1;
+      justFinished = true;
       buzz([120, 80, 120]);
     } else {
       buzz(15);
@@ -95,6 +117,7 @@
     state.count = last.count;
     state.rounds = last.rounds;
     last = null;
+    justFinished = false;
     save(); draw();
   });
 
@@ -103,6 +126,7 @@
     state.count = 0;
     state.rounds = 0;
     last = null;
+    justFinished = false;
     save(); draw();
   });
 

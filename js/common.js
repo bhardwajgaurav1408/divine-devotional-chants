@@ -42,7 +42,15 @@ window.esc = function (text) {
 
   function shareUrl() {
     var h1 = document.querySelector("h1");
-    var title = (h1 ? h1.textContent.trim() : document.title).replace(/\s+/g, " ");
+    var title;
+    var en = h1 && h1.querySelector(".l-en"), hi = h1 && h1.querySelector(".l-hi");
+    if (en && hi) {
+      // Mantra pages hold both languages in the heading. Join them with a bar so they do not run together.
+      title = en.textContent.trim() + " | " + hi.textContent.trim();
+    } else {
+      title = (h1 ? h1.textContent.trim() : document.title);
+    }
+    title = title.replace(/\s+/g, " ");
     var link = location.origin + location.pathname;
     return "https://wa.me/?text=" + encodeURIComponent("🙏 " + title + "\n" + link);
   }
