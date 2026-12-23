@@ -158,6 +158,7 @@ MANTRAS = [
     },
 ]
 
+from vrats import VRATS, DATE_NOTE_EN, DATE_NOTE_HI  # noqa: E402
 from more_mantras import MORE  # noqa: E402
 from more_mantras2 import MORE2  # noqa: E402
 MANTRAS += MORE
@@ -219,7 +220,7 @@ NAV = """
 FOOT = """
 <footer class="site-footer">
   <div class="wrap">
-    <p>&copy; 2026 Divine Devotional Chants · <a href="about.html" data-i18n="foot.about">About</a> · <a href="contact.html" data-i18n="foot.contact">Contact</a> · <a href="privacy.html" data-i18n="foot.privacy">Privacy</a> · <a href="%(ch)s" target="_blank" rel="noopener" data-i18n="foot.yt">YouTube channel</a></p>
+    <p>&copy; 2026 Divine Devotional Chants · <a href="about.html" data-i18n="foot.about">About</a> · <a href="festivals.html" data-i18n="foot.fest">Vrat &amp; Festivals</a> · <a href="contact.html" data-i18n="foot.contact">Contact</a> · <a href="privacy.html" data-i18n="foot.privacy">Privacy</a> · <a href="%(ch)s" target="_blank" rel="noopener" data-i18n="foot.yt">YouTube channel</a></p>
     <p data-i18n="foot.note">Shared in the spirit of faith and tradition. Not medical or professional advice.</p>
   </div>
 </footer>
@@ -347,12 +348,78 @@ def text_page(path, title_en, title_hi, desc, sections):
     return path, out
 
 
+# ---------------------------------------------------------------- vrat and festival pages
+def vrat_scripts():
+    return '\n<script src="js/panchang.js"></script>\n<script src="js/vrats-data.js"></script>\n<script src="js/vrat.js"></script>'
+
+
+def vrat_page(v):
+    path = v["slug"] + ".html"
+    title = "%s: Date, Puja Vidhi and Mantras | Divine Devotional Chants" % v["en"]
+    out = head(title, v["desc_en"], path)
+    out += NAV % {"cur": ""}
+    out += '\n<main>\n  <div class="wrap">\n'
+    out += '    <p class="crumbs"><a href="index.html" data-i18n="nav.home">Home</a> › <a href="festivals.html" data-i18n="foot.fest">Vrat &amp; Festivals</a> › %s</p>\n' % bi(esc(v["en"]), esc(v["hi"]))
+    out += '    <h1 class="page-h1">%s</h1>\n' % bi(esc(v["en"]), esc(v["hi"]))
+    out += '    <article class="card mantra">\n'
+    out += '      <p class="l-en">%s</p>\n      <p class="l-hi" lang="hi">%s</p>\n' % (esc(v["intro_en"]), esc(v["intro_hi"]))
+    out += '      <h2 class="sec">%s</h2>\n' % bi("Upcoming dates", "आने वाली तिथियाँ")
+    out += '      <div class="vrat-dates" data-vrat="%s" data-count="6"></div>\n' % v["slug"]
+    out += '      <p class="note"><span class="l-en">%s</span><span class="l-hi" lang="hi">%s</span></p>\n' % (esc(DATE_NOTE_EN), esc(DATE_NOTE_HI))
+    out += '    </article>\n'
+    out += '    <section class="card mantra">\n      <h2 class="sec">%s</h2>\n' % bi("How it is observed", "कैसे मनाया जाता है")
+    out += '      <ul class="l-en">%s</ul>\n' % "".join("<li>%s</li>" % esc(x) for x in v["obs_en"])
+    out += '      <ul class="l-hi" lang="hi">%s</ul>\n' % "".join("<li>%s</li>" % esc(x) for x in v["obs_hi"])
+    if v.get("note_en"):
+        out += '      <p class="note"><span class="l-en">%s</span><span class="l-hi" lang="hi">%s</span></p>\n' % (esc(v["note_en"]), esc(v["note_hi"]))
+    out += '    </section>\n'
+    byslug = {m["slug"]: m for m in MANTRAS}
+    out += '    <section class="card mantra">\n      <h2 class="sec">%s</h2>\n      <div class="chips">\n' % bi("Mantras to chant", "जपने के मंत्र")
+    for sl in v["mantras"]:
+        m = byslug[sl]
+        out += '        <a class="chip" href="%s.html">%s</a>\n' % (sl, bi(esc(m["en"]), esc(m["hi"])))
+    out += '      </div>\n      <p class="actions"><a class="btn btn-gold" href="jaap.html">%s</a></p>\n    </section>\n' % bi("📿 Open the jaap counter", "📿 जाप काउंटर खोलिए")
+    out += '    <section>\n      <h2 class="sec center">%s</h2>\n      <div class="chips others">\n' % bi("More vrats and festivals", "और व्रत व त्योहार")
+    for o in VRATS:
+        if o["slug"] != v["slug"]:
+            out += '        <a class="chip" href="%s.html">%s</a>\n' % (o["slug"], bi(esc(o["en"]), esc(o["hi"])))
+    out += '        <a class="chip" href="festivals.html">%s</a>\n      </div>\n    </section>\n' % bi("Full calendar →", "पूरा कैलेंडर →")
+    out += '    <p class="note"><span class="l-en">Traditions differ by family and region. This page is a simple guide, not a substitute for advice from your family priest or elders.</span><span class="l-hi" lang="hi">परंपराएँ परिवार और क्षेत्र के अनुसार भिन्न होती हैं। यह पन्ना एक सरल मार्गदर्शिका है, आपके पारिवारिक पंडित या बड़ों की सलाह का विकल्प नहीं।</span></p>\n'
+    out += "  </div>\n</main>\n"
+    out += foot(vrat_scripts() + '\n<script src="js/player.js"></script>')
+    return path, out
+
+
+def festivals_page():
+    path = "festivals.html"
+    out = head("Vrat and Festival Calendar: Ekadashi, Purnima, Pradosh, Diwali | Divine Devotional Chants",
+               "Upcoming Hindu vrat and festival dates: Ekadashi, Purnima, Amavasya, Pradosh, Sankashti, Navratri, Diwali, Holi and more, with simple puja guides and mantras.", path)
+    out += NAV % {"cur": ""}
+    out += '\n<main>\n  <div class="wrap">\n'
+    out += '    <p class="crumbs"><a href="index.html" data-i18n="nav.home">Home</a> › %s</p>\n' % bi("Vrat &amp; Festivals", "व्रत और त्योहार")
+    out += '    <h1 class="page-h1">%s</h1>\n' % bi("Vrat and Festival Calendar", "व्रत और त्योहार कैलेंडर")
+    out += '    <article class="card">\n      <h2 class="sec">%s</h2>\n' % bi("Coming up", "आगे आने वाले")
+    out += '      <div class="vrat-dates" id="vrat-hub-list" data-count="14" data-all="1"></div>\n'
+    out += '      <p class="note"><span class="l-en">%s</span><span class="l-hi" lang="hi">%s</span></p>\n    </article>\n' % (esc(DATE_NOTE_EN), esc(DATE_NOTE_HI))
+    for kind, h_en, h_hi in (("vrat", "Monthly vrats", "मासिक व्रत"), ("festival", "Festivals", "त्योहार")):
+        out += '    <section class="card">\n      <h2 class="sec">%s</h2>\n      <div class="chips">\n' % bi(h_en, h_hi)
+        for v in VRATS:
+            if v["kind"] == kind:
+                out += '        <a class="chip" href="%s.html">%s</a>\n' % (v["slug"], bi(esc(v["en"]), esc(v["hi"])))
+        out += '      </div>\n    </section>\n'
+    out += "  </div>\n</main>\n"
+    out += foot(vrat_scripts())
+    return path, out
+
+
 def main():
     pages = [mantra_page(m) for m in MANTRAS]
     pages.append(text_page("about.html", "About", "हमारे बारे में",
                            "About Divine Devotional Chants: a Hindi devotional channel and its companion website with mantras, a jaap counter and a daily Panchang.", ABOUT))
     pages.append(text_page("contact.html", "Contact", "संपर्क",
                            "How to contact Divine Devotional Chants, report a mistake, or ask to remove your email address.", CONTACT))
+    pages += [vrat_page(v) for v in VRATS]
+    pages.append(festivals_page())
     for path, content in pages:
         with open(os.path.join(ROOT, path), "w", encoding="utf-8") as f:
             f.write(content)
@@ -368,9 +435,14 @@ def main():
                 "// Only traditional mantras or original lyrics belong here. Meanings are short summaries.\n"
                 "window.MANTRAS = " + json.dumps(rows, ensure_ascii=False, indent=2) + ";\n")
 
+    vdata = [{"slug": v["slug"], "en": v["en"], "hi": v["hi"], "kind": v["kind"], "rules": v["rules"]} for v in VRATS]
+    with open(os.path.join(ROOT, "js", "vrats-data.js"), "w", encoding="utf-8") as f:
+        f.write("// Generated by scripts/build_pages.py from scripts/vrats.py. Edit those, not this file.\n"
+                "window.VRATS = " + json.dumps(vdata, ensure_ascii=False, indent=1) + ";\n")
+
     # sitemap
-    urls = ["", "jaap.html", "mantras.html"] + [m["slug"] + ".html" for m in MANTRAS] + ["about.html", "contact.html", "privacy.html"]
-    prio = {"": "1.0", "jaap.html": "0.8", "mantras.html": "0.8", "privacy.html": "0.2", "about.html": "0.4", "contact.html": "0.4"}
+    urls = ["", "jaap.html", "mantras.html", "festivals.html"] + [m["slug"] + ".html" for m in MANTRAS] + [v["slug"] + ".html" for v in VRATS] + ["about.html", "contact.html", "privacy.html"]
+    prio = {"": "1.0", "jaap.html": "0.8", "mantras.html": "0.8", "festivals.html": "0.8", "privacy.html": "0.2", "about.html": "0.4", "contact.html": "0.4"}
     freq = {"": "daily", "privacy.html": "yearly"}
     xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:

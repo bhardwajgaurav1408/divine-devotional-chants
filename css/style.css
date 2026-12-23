@@ -489,3 +489,14 @@ a.mantra-link { text-decoration: none; color: inherit; }
   .page-h1 { font-size: 1.5rem; }
   .wrow { grid-template-columns: 1fr; gap: 2px; }
 }
+
+/* Vrat and festival date lists */
+.vrat-dates { display: grid; gap: 0; margin: 4px 0 10px; }
+.vrow { display: grid; grid-template-columns: minmax(150px, 220px) 1fr; gap: 14px; padding: 10px 0; border-bottom: 1px solid rgba(128,90,40,.18); align-items: center; }
+.vrow:last-child { border-bottom: 0; }
+.vrow .vdate b { display: block; }
+.vrow .vdate span, .vrow .vname span { display: block; font-size: .88rem; color: var(--muted); }
+.vrow .vname b { color: var(--maroon); }
+:root[data-theme="night"] .vrow .vname b { color: var(--gold); }
+.vrow .vname a { text-decoration: none; }
+@media (max-width: 600px) { .vrow { grid-template-columns: 1fr; gap: 2px; } }
