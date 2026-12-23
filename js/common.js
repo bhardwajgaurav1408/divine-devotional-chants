@@ -41,7 +41,7 @@ window.esc = function (text) {
   function tr(k, fb) { return window.t ? window.t(k) : fb; }
 
   function shareUrl() {
-    var h1 = document.querySelector("h1");
+    var h1 = document.querySelector("h1") || document.querySelector("main h2");
     var title;
     var en = h1 && h1.querySelector(".l-en"), hi = h1 && h1.querySelector(".l-hi");
     if (en && hi) {
@@ -82,6 +82,23 @@ window.esc = function (text) {
       items.push([sec.querySelector("#cta-p"), "cta.p", ""]);
       items.push([sec.querySelector("#cta-sub"), "join.btn", "▶ Subscribe on YouTube"]);
       items.push([sec.querySelector("#cta-wa"), "share.wa", "Share on WhatsApp"]);
+    }
+
+    // 2b. Mantra list and Vrat & Festivals hub: the same share + subscribe box at the end of the page
+    var listWrap = document.getElementById("mantra-list") || document.getElementById("vrat-hub-list");
+    if (listWrap && !document.getElementById("cta-wa")) {
+      var wrap = document.querySelector("main .wrap");
+      var sec2 = document.createElement("section");
+      sec2.innerHTML = '<div class="panel"><h2 id="cta-h"></h2><p id="cta-p"></p>' +
+        '<a class="btn btn-red" id="cta-sub" target="_blank" rel="noopener"></a>' +
+        '<a class="btn btn-wa" id="cta-wa" target="_blank" rel="noopener"></a></div>';
+      wrap.appendChild(sec2);
+      sec2.querySelector("#cta-sub").href = SUB;
+      sec2.querySelector("#cta-wa").href = shareUrl();
+      items.push([sec2.querySelector("#cta-h"), "cta2.h", "Found this useful? 🙏"]);
+      items.push([sec2.querySelector("#cta-p"), "cta2.p", ""]);
+      items.push([sec2.querySelector("#cta-sub"), "join.btn", "▶ Subscribe on YouTube"]);
+      items.push([sec2.querySelector("#cta-wa"), "share.wa", "Share on WhatsApp"]);
     }
 
     // 3. Home page: share next to the Subscribe button

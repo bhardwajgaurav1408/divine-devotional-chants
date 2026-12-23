@@ -49,7 +49,7 @@
 
       "join.h": "Join the family 🙏", "join.p": "Subscribe on YouTube for new bhajans, mantras and kirtan every week.",
       "join.btn": "▶ Subscribe on YouTube",
-      "sub.btn": "▶ Subscribe", "share.wa": "Share on WhatsApp", "cta.h": "Enjoyed this chant? 🙏", "cta.p": "Hear it sung, and get a new mantra or kirtan every week. Subscribe on our YouTube channel — it is free.",
+      "sub.btn": "▶ Subscribe", "share.wa": "Share on WhatsApp", "cta2.h": "Found this useful? 🙏", "cta2.p": "Share it with family and friends, and subscribe on YouTube for a new mantra or kirtan every week.", "cta.h": "Enjoyed this chant? 🙏", "cta.p": "Hear it sung, and get a new mantra or kirtan every week. Subscribe on our YouTube channel — it is free.",
 
       "foot.yt": "YouTube channel", "foot.privacy": "Privacy", "foot.about": "About", "foot.contact": "Contact", "foot.fest": "Vrat & Festivals",
       "vrat.today": "Today", "vrat.tomorrow": "Tomorrow", "vrat.in": "in {n} days", "vrat.home.h": "Coming up: vrat and festivals", "vrat.all": "Full vrat and festival calendar →", "vrat.none": "No date found in the next year.", "vrat.view": "Read the guide →",
@@ -132,7 +132,7 @@
 
       "join.h": "परिवार से जुड़िए 🙏", "join.p": "हर हफ़्ते नए भजन, मंत्र और कीर्तन के लिए यूट्यूब पर सब्सक्राइब कीजिए।",
       "join.btn": "▶ यूट्यूब पर सब्सक्राइब करें",
-      "sub.btn": "▶ सब्सक्राइब", "share.wa": "व्हाट्सऐप पर शेयर करें", "cta.h": "यह जाप अच्छा लगा? 🙏", "cta.p": "इसे सुनिए, और हर हफ़्ते नया मंत्र या कीर्तन पाइए। हमारे यूट्यूब चैनल को सब्सक्राइब कीजिए — यह मुफ़्त है।",
+      "sub.btn": "▶ सब्सक्राइब", "share.wa": "व्हाट्सऐप पर शेयर करें", "cta2.h": "यह पेज काम का लगा? 🙏", "cta2.p": "इसे परिवार और दोस्तों को भेजिए, और हर हफ़्ते नए मंत्र या कीर्तन के लिए YouTube पर सब्सक्राइब कीजिए।", "cta.h": "यह जाप अच्छा लगा? 🙏", "cta.p": "इसे सुनिए, और हर हफ़्ते नया मंत्र या कीर्तन पाइए। हमारे यूट्यूब चैनल को सब्सक्राइब कीजिए — यह मुफ़्त है।",
 
       "foot.yt": "यूट्यूब चैनल", "foot.privacy": "गोपनीयता", "foot.about": "हमारे बारे में", "foot.contact": "संपर्क", "foot.fest": "व्रत और त्योहार",
       "vrat.today": "आज", "vrat.tomorrow": "कल", "vrat.in": "{n} दिन में", "vrat.home.h": "आगे आने वाले: व्रत और त्योहार", "vrat.all": "पूरा व्रत और त्योहार कैलेंडर →", "vrat.none": "अगले एक साल में कोई तिथि नहीं मिली।", "vrat.view": "विधि पढ़िए →",
