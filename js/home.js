@@ -145,3 +145,44 @@
   // Redraw the text we create ourselves when the language changes.
   document.addEventListener("langchange", function () { if (lastData) render(lastData, false); });
 })();
+
+
+// Sunrise, sunset and temperature strip for New Delhi.
+(function () {
+  var rise = document.getElementById("wx-rise"), set = document.getElementById("wx-set"), tempEl = document.getElementById("wx-temp");
+  if (!rise || !window.sunTimes) return;
+  function hm(ms) {
+    var d = new Date(ms + 5.5 * 3600000), h = d.getUTCHours(), m = d.getUTCMinutes();
+    return (h % 12 || 12) + ":" + (m < 10 ? "0" : "") + m + " " + (h < 12 ? "AM" : "PM");
+  }
+  var st = window.sunTimes(Date.now());
+  rise.textContent = hm(st.rise);
+  set.textContent = hm(st.set);
+
+  function icon(code, night) {
+    if (code === 0) return night ? "🌙" : "☀️";
+    if (code <= 2) return night ? "☁️" : "⛅";
+    if (code === 3) return "☁️";
+    if (code === 45 || code === 48) return "🌫️";
+    if (code >= 51 && code <= 67 || code >= 80 && code <= 82) return "🌧️";
+    if (code >= 71 && code <= 77) return "❄️";
+    if (code >= 95) return "⛈️";
+    return "🌡️";
+  }
+  function show(c) {
+    var n = Date.now() < st.rise || Date.now() >= st.set;
+    tempEl.innerHTML = '<span class="wx-ic">' + icon(c.code, n) + "</span> <b>" + Math.round(c.temp) + "°C</b>";
+    tempEl.hidden = false;
+  }
+  var KEY = "wx1", cached = null;
+  try { cached = JSON.parse(sessionStorage.getItem(KEY) || "null"); } catch (e) {}
+  if (cached && Date.now() - cached.at < 30 * 60000) { show(cached); return; }
+  fetch("https://api.open-meteo.com/v1/forecast?latitude=28.6139&longitude=77.209&current=temperature_2m,weather_code&timezone=Asia%2FKolkata")
+    .then(function (r) { return r.json(); })
+    .then(function (j) {
+      var c = { temp: j.current.temperature_2m, code: j.current.weather_code, at: Date.now() };
+      try { sessionStorage.setItem(KEY, JSON.stringify(c)); } catch (e) {}
+      show(c);
+    })
+    .catch(function () { /* temperature stays hidden; sunrise and sunset still show */ });
+})();

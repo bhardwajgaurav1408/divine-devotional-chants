@@ -5,7 +5,7 @@
   var DICT = {
     en: {
       "nav.home": "Home", "nav.jaap": "Jaap Counter", "nav.mantras": "Mantras",
-      "theme.day": "☀️ Day", "theme.night": "🌙 Night", "theme.auto": "🌗 Auto",
+      "theme.day": "☀️ Day", "theme.night": "🌙 Night", "theme.auto": "🌗 Auto", "wx.rise": "Sunrise", "wx.set": "Sunset", "wx.city": "New Delhi", "wx.now": "now",
       "lang.btn": "हिन्दी", "lang.title": "भाषा बदलें: हिन्दी",
 
       "hero.h1": "One mantra a day, peace for the mind",
@@ -68,7 +68,7 @@
       "mantras.note": "The meanings here are short and simple. For deeper understanding or the correct way to chant, please learn from a teacher or elder.",
       "mantras.meaning": "Meaning:", "mantras.chant": "📿 Chant with counter", "mantras.listen": "▶ Listen on YouTube", "mantras.page": "Full page →",
 
-      "priv.h": "Privacy", "priv.updated": "Last updated: 23 December 2026",
+      "priv.h": "Privacy", "priv.updated": "Last updated: 24 December 2026",
       "priv.collect.h": "What we collect",
       "priv.collect.p": "<strong>Email address, only if you choose to sign up.</strong> We ask for nothing else: no name, phone number or location.",
       "priv.why.h": "Why we collect it",
@@ -82,14 +82,14 @@
       "priv.videos.h": "Videos",
       "priv.videos.p": "Videos play from YouTube only after you press play, using YouTube's privacy-enhanced player. YouTube's own privacy policy applies to videos you play.",
       "priv.host.h": "Hosting",
-      "priv.host.p": "This site is hosted on GitHub Pages. GitHub may keep standard server logs, such as IP addresses, under its own privacy statement. We also use Cloudflare Web Analytics to count page views. It sets no cookies and does not track individual visitors.",
+      "priv.host.p": "This site is hosted on GitHub Pages. GitHub may keep standard server logs, such as IP addresses, under its own privacy statement. We also use Cloudflare Web Analytics to count page views. It sets no cookies and does not track individual visitors. The home page also asks Open-Meteo, a free weather service, for the current temperature of New Delhi. That request comes from your browser and carries no personal details beyond what any web request includes, such as your IP address.",
       "priv.changes.h": "Changes",
       "priv.changes.p": "If this page changes, the date above will change too."
     },
 
     hi: {
       "nav.home": "होम", "nav.jaap": "जाप काउंटर", "nav.mantras": "मंत्र",
-      "theme.day": "☀️ दिन", "theme.night": "🌙 रात", "theme.auto": "🌗 ऑटो",
+      "theme.day": "☀️ दिन", "theme.night": "🌙 रात", "theme.auto": "🌗 ऑटो", "wx.rise": "सूर्योदय", "wx.set": "सूर्यास्त", "wx.city": "नई दिल्ली", "wx.now": "अभी",
       "lang.btn": "English", "lang.title": "Change language: English",
 
       "hero.h1": "हर दिन एक मंत्र, मन को शांति",
@@ -152,7 +152,7 @@
       "mantras.note": "यहाँ दिए अर्थ संक्षिप्त और सरल हैं। गहरी समझ या सही उच्चारण के लिए कृपया किसी गुरु या बड़े से सीखिए।",
       "mantras.meaning": "अर्थ:", "mantras.chant": "📿 काउंटर के साथ जपें", "mantras.listen": "▶ यूट्यूब पर सुनें", "mantras.page": "पूरा पन्ना →",
 
-      "priv.h": "गोपनीयता", "priv.updated": "अंतिम अपडेट: 23 दिसंबर 2026",
+      "priv.h": "गोपनीयता", "priv.updated": "अंतिम अपडेट: 24 दिसंबर 2026",
       "priv.collect.h": "हम क्या लेते हैं",
       "priv.collect.p": "<strong>सिर्फ़ ईमेल पता, और वह भी तभी जब आप खुद साइन-अप करें।</strong> इसके अलावा हम कुछ नहीं माँगते: न नाम, न फ़ोन नंबर, न स्थान।",
       "priv.why.h": "क्यों लेते हैं",
@@ -166,7 +166,7 @@
       "priv.videos.h": "वीडियो",
       "priv.videos.p": "वीडियो आपके प्ले दबाने के बाद ही यूट्यूब के प्राइवेसी-एन्हांस्ड प्लेयर से चलते हैं। आप जो वीडियो चलाते हैं उस पर यूट्यूब की अपनी गोपनीयता नीति लागू होती है।",
       "priv.host.h": "होस्टिंग",
-      "priv.host.p": "यह साइट GitHub Pages पर चलती है। GitHub अपने गोपनीयता कथन के अनुसार सामान्य सर्वर लॉग, जैसे आईपी पते, रख सकता है। हम पन्नों के व्यू गिनने के लिए Cloudflare Web Analytics भी इस्तेमाल करते हैं। यह कोई कुकी नहीं लगाता और अलग-अलग पाठकों को ट्रैक नहीं करता।",
+      "priv.host.p": "यह साइट GitHub Pages पर चलती है। GitHub अपने गोपनीयता कथन के अनुसार सामान्य सर्वर लॉग, जैसे आईपी पते, रख सकता है। हम पन्नों के व्यू गिनने के लिए Cloudflare Web Analytics भी इस्तेमाल करते हैं। यह कोई कुकी नहीं लगाता और अलग-अलग पाठकों को ट्रैक नहीं करता। होम पेज नई दिल्ली का मौजूदा तापमान दिखाने के लिए एक मुफ़्त मौसम सेवा Open-Meteo से भी पूछता है। यह अनुरोध आपके ब्राउज़र से जाता है और इसमें आपका कोई निजी विवरण नहीं होता, सिवाय उसके जो हर वेब अनुरोध के साथ जाता है, जैसे आईपी पता।",
       "priv.changes.h": "बदलाव",
       "priv.changes.p": "इस पन्ने में कोई बदलाव होगा तो ऊपर की तारीख भी बदल जाएगी।"
     }
