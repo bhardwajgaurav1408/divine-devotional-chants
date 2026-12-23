@@ -13,7 +13,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-SITE = "https://bhardwajgaurav1408.github.io/divine-devotional-chants/"
+SITE = "https://devotionalchants.in/"
 CHANNEL = "https://www.youtube.com/@DivinedevotionalChants"
 UPDATED = "2026-12-23"
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
