@@ -603,3 +603,14 @@ footer.site-footer { background: #7a1233; color: #ffe9b0; }
   .stat small { font-size: 0.8rem; }
   .soc a { padding: 9px 16px; }
 }
+
+/* Brand-colour social icons */
+.nav-soc { width: 36px; height: 36px; padding: 0 !important; color: #fff !important; box-shadow: 0 2px 6px rgba(0,0,0,.3); }
+.nav-soc[title="Instagram"], .soc .s-ig {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%) !important;
+}
+.nav-soc[title="Facebook"], .soc .s-fb { background: #1877f2 !important; }
+.nav-soc:hover { transform: translateY(-2px); filter: brightness(1.1); background-color: inherit; color: #fff !important; }
+.nav-soc[title="Instagram"]:hover { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%) !important; }
+.nav-soc[title="Facebook"]:hover { background: #1877f2 !important; }
+.nav-soc svg { width: 20px; height: 20px; }

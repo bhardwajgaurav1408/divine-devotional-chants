@@ -11,25 +11,50 @@ window.esc = function (text) {
 
 (function () {
   var root = document.documentElement;
-  var saved = null;
-  try { saved = localStorage.getItem("theme"); } catch (e) {}
-  var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-  var theme = saved || (prefersDark ? "night" : "day");
-  root.setAttribute("data-theme", theme);
+
+  // Sunrise and sunset for New Delhi (same place as the Panchang), computed in the browser.
+  function sunTimes(now) {
+    var rad = Math.PI / 180, lat = 28.6139, lw = 77.209;
+    var jd = now / 86400000 + 2440587.5;
+    var n = Math.ceil(jd - 2451545.0009 + 69.184 / 86400);
+    var js = n + 0.0009 - lw / 360;
+    var M = (357.5291 + 0.98560028 * js) % 360;
+    var C = 1.9148 * Math.sin(M * rad) + 0.02 * Math.sin(2 * M * rad) + 0.0003 * Math.sin(3 * M * rad);
+    var L = (M + C + 180 + 102.9372) % 360;
+    var jt = 2451545 + js + 0.0053 * Math.sin(M * rad) - 0.0069 * Math.sin(2 * L * rad);
+    var sd = Math.sin(L * rad) * Math.sin(23.4397 * rad);
+    var cd = Math.cos(Math.asin(sd));
+    var w = Math.acos((Math.sin(-0.833 * rad) - Math.sin(lat * rad) * sd) / (Math.cos(lat * rad) * cd)) / rad;
+    function ms(j) { return (j - 2440587.5) * 86400000; }
+    return { rise: ms(jt - w / 360), set: ms(jt + w / 360) };
+  }
+  function autoTheme() {
+    var now = Date.now(), t = sunTimes(now);
+    return now >= t.rise && now < t.set ? "day" : "night";
+  }
+  window.sunTimes = sunTimes;
+
+  var mode = "auto";
+  try { mode = localStorage.getItem("themeMode") || "auto"; } catch (e) {}
+  function apply() { root.setAttribute("data-theme", mode === "auto" ? autoTheme() : mode); }
+  apply();
 
   document.addEventListener("DOMContentLoaded", function () {
     var btn = document.getElementById("theme-btn");
     if (!btn) return;
+    var ICON = { auto: "🌗 Auto", day: "☀️ Day", night: "🌙 Night" };
     function label() {
-      var night = root.getAttribute("data-theme") === "night";
-      btn.textContent = window.t ? window.t(night ? "theme.day" : "theme.night") : (night ? "☀️ Day" : "🌙 Night");
+      btn.textContent = window.t ? window.t("theme." + mode) : ICON[mode];
+      btn.title = mode === "auto" ? "Follows sunrise and sunset" : "";
     }
     label();
     document.addEventListener("langchange", label);
+    // Keep Auto in step if the page stays open across sunrise or sunset.
+    setInterval(function () { if (mode === "auto") apply(); }, 60000);
     btn.addEventListener("click", function () {
-      var next = root.getAttribute("data-theme") === "night" ? "day" : "night";
-      root.setAttribute("data-theme", next);
-      try { localStorage.setItem("theme", next); } catch (e) {}
+      mode = mode === "auto" ? "day" : mode === "day" ? "night" : "auto";
+      try { localStorage.setItem("themeMode", mode); } catch (e) {}
+      apply();
       label();
     });
   });

@@ -5,7 +5,7 @@
   var DICT = {
     en: {
       "nav.home": "Home", "nav.jaap": "Jaap Counter", "nav.mantras": "Mantras",
-      "theme.day": "☀️ Day", "theme.night": "🌙 Night",
+      "theme.day": "☀️ Day", "theme.night": "🌙 Night", "theme.auto": "🌗 Auto",
       "lang.btn": "हिन्दी", "lang.title": "भाषा बदलें: हिन्दी",
 
       "hero.h1": "One mantra a day, peace for the mind",
@@ -89,7 +89,7 @@
 
     hi: {
       "nav.home": "होम", "nav.jaap": "जाप काउंटर", "nav.mantras": "मंत्र",
-      "theme.day": "☀️ दिन", "theme.night": "🌙 रात",
+      "theme.day": "☀️ दिन", "theme.night": "🌙 रात", "theme.auto": "🌗 ऑटो",
       "lang.btn": "English", "lang.title": "Change language: English",
 
       "hero.h1": "हर दिन एक मंत्र, मन को शांति",
