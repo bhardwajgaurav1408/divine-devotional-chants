@@ -187,5 +187,126 @@ window.MANTRAS = [
     "meaning_hi": "तुम्हारा अधिकार केवल कर्म करने पर है, उसके फलों पर कभी नहीं। कर्म के फल को अपना उद्देश्य मत बनाओ, और न ही अकर्म में तुम्हारी आसक्ति हो।",
     "video": "x43klGldNLM",
     "page": "karmanye-vadhikaraste-gita-2-47"
+  },
+  {
+    "id": "ram-jai-ram",
+    "name": "Shri Ram Jai Ram Jai Jai Ram",
+    "hindi": "श्री राम जय राम जय जय राम",
+    "deva": "श्री राम जय राम जय जय राम",
+    "roman": "Shri Ram Jai Ram Jai Jai Ram",
+    "meaning": "Glory to Lord Rama. A simple, joyful name-chant in praise of Rama, sung in kirtan and repeated at any time of day.",
+    "meaning_hi": "भगवान राम की जय। यह राम के गुणगान का सरल और आनंदमय नाम-जाप है, जिसे कीर्तन में गाया और दिन के किसी भी समय दोहराया जाता है।",
+    "video": "",
+    "page": "shri-ram-jai-ram-jai-jai-ram"
+  },
+  {
+    "id": "om-namo-narayanaya",
+    "name": "Om Namo Narayanaya",
+    "hindi": "ॐ नमो नारायणाय",
+    "deva": "ॐ नमो नारायणाय",
+    "roman": "Om Namo Narayanaya",
+    "meaning": "I bow to Lord Narayana (Vishnu), the one who dwells in all beings. A mantra of surrender and calm.",
+    "meaning_hi": "मैं भगवान नारायण (विष्णु) को नमन करता हूँ, जो सभी प्राणियों में निवास करते हैं। यह समर्पण और शांति का मंत्र है।",
+    "video": "",
+    "page": "om-namo-narayanaya-mantra"
+  },
+  {
+    "id": "krishnaya-vasudevaya",
+    "name": "Krishnaya Vasudevaya Haraye",
+    "hindi": "कृष्णाय वासुदेवाय हरये",
+    "deva": "कृष्णाय वासुदेवाय हरये परमात्मने ।\nप्रणतः क्लेशनाशाय गोविन्दाय नमो नमः ॥",
+    "roman": "Krishnaya Vasudevaya Haraye Paramatmane\nPranatah Klesha-nashaya Govindaya Namo Namah",
+    "meaning": "I bow again and again to Krishna, son of Vasudeva, Hari, the Supreme Soul, Govinda, who removes the troubles of those who bow to him.",
+    "meaning_hi": "मैं बार-बार कृष्ण, वासुदेव-पुत्र, हरि, परमात्मा और गोविंद को नमन करता हूँ, जो शरण में आने वालों के क्लेश दूर करते हैं।",
+    "video": "",
+    "page": "krishnaya-vasudevaya-haraye-paramatmane"
+  },
+  {
+    "id": "asato-ma",
+    "name": "Asato Ma Sadgamaya",
+    "hindi": "असतो मा सद्गमय",
+    "deva": "असतो मा सद्गमय ।\nतमसो मा ज्योतिर्गमय ।\nमृत्योर्मा अमृतं गमय ॥\nॐ शान्तिः शान्तिः शान्तिः ॥",
+    "roman": "Asato Ma Sad-gamaya\nTamaso Ma Jyotir-gamaya\nMrityor Ma Amritam Gamaya\nOm Shantih Shantih Shantih",
+    "meaning": "Lead me from untruth to truth. Lead me from darkness to light. Lead me from death to immortality. Om, peace, peace, peace.",
+    "meaning_hi": "मुझे असत्य से सत्य की ओर ले चलो। अंधकार से प्रकाश की ओर ले चलो। मृत्यु से अमरता की ओर ले चलो। ॐ शांति, शांति, शांति।",
+    "video": "",
+    "page": "asato-ma-sadgamaya"
+  },
+  {
+    "id": "shanta-karam",
+    "name": "Shantakaram Bhujagashayanam (Vishnu Shloka)",
+    "hindi": "शान्ताकारं भुजगशयनं (विष्णु श्लोक)",
+    "deva": "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं\nविश्वाधारं गगनसदृशं मेघवर्णं शुभाङ्गम् ।\nलक्ष्मीकान्तं कमलनयनं योगिहृद्ध्यानगम्यं\nवन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम् ॥",
+    "roman": "Shantakaram Bhujagashayanam Padmanabham Suresham\nVishvadharam Gagana-sadrisham Megha-varnam Shubhangam\nLakshmikantam Kamala-nayanam Yogi-hridhyana-gamyam\nVande Vishnum Bhava-bhaya-haram Sarva-lokaika-natham",
+    "meaning": "I bow to Lord Vishnu, who is peaceful in form and rests on the serpent Shesha, with a lotus rising from his navel, lord of the gods, support of the universe, vast like the sky, dark like a rain cloud, with beautiful limbs, the beloved of Lakshmi, lotus-eyed, reached by yogis in meditation, remover of the fear of worldly life, the one Lord of all the worlds.",
+    "meaning_hi": "मैं भगवान विष्णु को नमन करता हूँ, जो शांत स्वरूप वाले हैं, शेषनाग पर शयन करते हैं, जिनकी नाभि से कमल निकला है, जो देवताओं के स्वामी, विश्व के आधार, आकाश के समान विशाल, मेघ के समान श्याम वर्ण और सुंदर अंगों वाले हैं, लक्ष्मी के प्रिय, कमलनयन, योगियों के ध्यान से पाने योग्य, संसार के भय को हरने वाले और समस्त लोकों के एकमात्र स्वामी हैं।",
+    "video": "",
+    "page": "shantakaram-bhujagashayanam-vishnu-shloka"
+  },
+  {
+    "id": "gajananam",
+    "name": "Gajananam Bhutaganadi Sevitam (Ganesh Shloka)",
+    "hindi": "गजाननं भूतगणादिसेवितं (गणेश श्लोक)",
+    "deva": "गजाननं भूतगणादिसेवितं कपित्थजम्बूफलसारभक्षितम् ।\nउमासुतं शोकविनाशकारकं नमामि विघ्नेश्वरपादपङ्कजम् ॥",
+    "roman": "Gajananam Bhuta-ganadi-sevitam Kapittha-jambu-phala-sara-bhakshitam\nUma-sutam Shoka-vinasha-karakam Namami Vighneshvara-pada-pankajam",
+    "meaning": "I bow at the lotus feet of Ganesha, the elephant-faced one, served by the Ganas and other beings, who enjoys the essence of the wood-apple and jamun fruits, the son of Uma (Parvati), the remover of sorrow and the lord of obstacles.",
+    "meaning_hi": "मैं विघ्नेश्वर गणेश जी के चरण-कमलों को नमन करता हूँ, जो गजमुख हैं, भूतगणों आदि से सेवित हैं, कैथ और जामुन के फलों का सार ग्रहण करते हैं, उमा (पार्वती) के पुत्र हैं और शोक का नाश करने वाले हैं।",
+    "video": "",
+    "page": "gajananam-bhutaganadi-sevitam-ganesh-shloka"
+  },
+  {
+    "id": "kali",
+    "name": "Om Krim Kalikayai Namah",
+    "hindi": "ॐ क्रीं कालिकायै नमः",
+    "deva": "ॐ क्रीं कालिकायै नमः",
+    "roman": "Om Krim Kalikayai Namah",
+    "meaning": "I bow to Goddess Kali, the fierce form of the divine mother who destroys fear and ignorance.",
+    "meaning_hi": "मैं देवी काली को नमन करता हूँ, जो दिव्य माता का उग्र रूप हैं और भय तथा अज्ञान का नाश करती हैं।",
+    "video": "PGM-Riv5wu8",
+    "page": "om-krim-kalikayai-namah"
+  },
+  {
+    "id": "ya-devi",
+    "name": "Ya Devi Sarvabhuteshu (Devi Stuti)",
+    "hindi": "या देवी सर्वभूतेषु (देवी स्तुति)",
+    "deva": "या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता ।\nनमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः ॥",
+    "roman": "Ya Devi Sarva-bhuteshu Shakti-rupena Samsthita\nNamastasyai Namastasyai Namastasyai Namo Namah",
+    "meaning": "To the Goddess who dwells in all beings in the form of power (Shakti), I bow to her, I bow to her, I bow to her, again and again.",
+    "meaning_hi": "जो देवी सब प्राणियों में शक्ति रूप में स्थित हैं, उन्हें नमस्कार, उन्हें नमस्कार, उन्हें नमस्कार, बारंबार नमस्कार।",
+    "video": "PGM-Riv5wu8",
+    "page": "ya-devi-sarvabhuteshu-shaktirupena"
+  },
+  {
+    "id": "brahmarpanam",
+    "name": "Brahmarpanam Brahma Havih (Meal Prayer)",
+    "hindi": "ब्रह्मार्पणं ब्रह्म हविः (भोजन मंत्र)",
+    "deva": "ब्रह्मार्पणं ब्रह्म हविर्ब्रह्माग्नौ ब्रह्मणा हुतम् ।\nब्रह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिना ॥",
+    "roman": "Brahmarpanam Brahma Havir Brahmagnau Brahmana Hutam\nBrahmaiva Tena Gantavyam Brahma-karma-samadhina",
+    "meaning": "The offering is Brahman, the oblation is Brahman, offered by Brahman into the fire that is Brahman. One who sees Brahman in every action reaches Brahman alone.",
+    "meaning_hi": "अर्पण करने का साधन ब्रह्म है, हवि ब्रह्म है, ब्रह्म रूपी अग्नि में ब्रह्म द्वारा ही आहुति दी गई है। जो हर कर्म में ब्रह्म को देखता है, वह ब्रह्म को ही प्राप्त होता है।",
+    "video": "",
+    "page": "brahmarpanam-brahma-havir-bhojan-mantra"
+  },
+  {
+    "id": "manojavam",
+    "name": "Manojavam Marut Tulya Vegam (Hanuman Shloka)",
+    "hindi": "मनोजवं मारुततुल्यवेगं (हनुमान श्लोक)",
+    "deva": "मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम् ।\nवातात्मजं वानरयूथमुख्यं श्रीरामदूतं शरणं प्रपद्ये ॥",
+    "roman": "Manojavam Maruta-tulya-vegam Jitendriyam Buddhimatam Varishtham\nVatatmajam Vanara-yutha-mukhyam Shri-Rama-dutam Sharanam Prapadye",
+    "meaning": "I take refuge in the messenger of Shri Rama: swift as the mind, as fast as the wind, master of his senses, the best among the wise, son of the Wind God, the chief of the vanara army.",
+    "meaning_hi": "मैं श्रीराम के दूत की शरण लेता हूँ, जो मन के समान तेज़ और वायु के समान वेग वाले हैं, इंद्रियों को जीतने वाले, बुद्धिमानों में श्रेष्ठ, पवनपुत्र और वानर सेना के प्रमुख हैं।",
+    "video": "J8ACrvSD0a4",
+    "page": "manojavam-marut-tulya-vegam-hanuman-shloka"
+  },
+  {
+    "id": "chalisa-doha",
+    "name": "Hanuman Chalisa Opening Doha (Shri Guru Charan)",
+    "hindi": "हनुमान चालीसा का पहला दोहा (श्रीगुरु चरन सरोज रज)",
+    "deva": "श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि ।\nबरनउँ रघुबर बिमल जसु जो दायकु फल चारि ॥",
+    "roman": "Shri Guru Charan Saroj Raj Nij Manu Mukuru Sudhari\nBaranau Raghubar Bimal Jasu Jo Dayaku Phal Chari",
+    "meaning": "Cleaning the mirror of my mind with the dust of my guru's lotus feet, I sing the pure glory of Shri Raghubar (Rama), which gives the four fruits of life.",
+    "meaning_hi": "श्रीगुरु के चरण-कमलों की धूल से अपने मन रूपी दर्पण को निर्मल करके मैं श्रीरघुवीर (राम) के पवित्र यश का वर्णन करता हूँ, जो चारों फल देने वाला है।",
+    "video": "",
+    "page": "hanuman-chalisa-opening-doha-shri-guru-charan"
   }
 ];

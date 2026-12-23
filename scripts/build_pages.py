@@ -159,7 +159,9 @@ MANTRAS = [
 ]
 
 from more_mantras import MORE  # noqa: E402
+from more_mantras2 import MORE2  # noqa: E402
 MANTRAS += MORE
+MANTRAS += MORE2
 
 HOW_EN = [
     "Sit comfortably with your back straight, and take a few slow breaths.",
