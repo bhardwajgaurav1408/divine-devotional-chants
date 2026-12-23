@@ -7,7 +7,11 @@ site's language button (class l-en / l-hi), so search engines can read the full 
 To add a mantra: add an entry to MANTRAS, also add it to js/mantras-data.js, then run this.
 """
 import html
+import json
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 SITE = "https://bhardwajgaurav1408.github.io/divine-devotional-chants/"
 CHANNEL = "https://www.youtube.com/@DivinedevotionalChants"
@@ -104,7 +108,7 @@ MANTRAS = [
         ],
         "about_en": "Karpuragauram is a well-known Sanskrit shloka in praise of Shiva. It is commonly recited at the end of a puja or aarti, and is also said when beginning something auspicious. It is a verse of two lines rather than a short repeating mantra, so people usually recite it once or a few times with attention to the words.",
         "about_hi": "कर्पूरगौरं शिव की स्तुति का प्रसिद्ध संस्कृत श्लोक है। इसे सामान्यतः पूजा या आरती के अंत में बोला जाता है, और किसी शुभ कार्य की शुरुआत में भी पढ़ा जाता है। यह दो पंक्तियों का श्लोक है, छोटा दोहराया जाने वाला मंत्र नहीं, इसलिए लोग इसे शब्दों पर ध्यान देते हुए एक या कुछ बार पढ़ते हैं।",
-        "video": "",
+        "video": "dZZclSCc_eU",
         "desc": "Karpuragauram Karunavataram shloka in Devanagari with Roman transliteration, meaning and word-by-word gloss. A Shiva shloka commonly recited after puja and aarti.",
     },
     {
@@ -129,7 +133,7 @@ MANTRAS = [
         ],
         "about_en": "The Gayatri Mantra is one of the oldest and best-known mantras. The verse itself comes from the Rigveda and is in the Gayatri metre; the opening “Om Bhur Bhuvah Svah” is added when it is chanted. Traditionally it is learned from a teacher and chanted at sunrise, midday and sunset, though many people chant it at other times too. If you want to follow the traditional method, please learn it from a teacher or elder.",
         "about_hi": "गायत्री मंत्र सबसे प्राचीन और सुप्रसिद्ध मंत्रों में से एक है। यह श्लोक ऋग्वेद से लिया गया है और गायत्री छंद में है; जाप के समय आरंभ में “ॐ भूर्भुवः स्वः” जोड़ा जाता है। परंपरा से इसे गुरु से सीखा जाता है और सूर्योदय, मध्याह्न तथा सूर्यास्त के समय जपा जाता है, हालाँकि कई लोग अन्य समय पर भी जपते हैं। यदि आप पारंपरिक विधि अपनाना चाहते हैं, तो कृपया किसी गुरु या बड़े से सीखिए।",
-        "video": "",
+        "video": "Y8YL-ceT4-Y", "shared": True,
         "desc": "Gayatri Mantra in Hindi (Devanagari) with Roman transliteration, simple meaning, word-by-word gloss and how it is traditionally chanted.",
     },
     {
@@ -149,10 +153,13 @@ MANTRAS = [
         ],
         "about_en": "“Om Gam Ganapataye Namah” is a short mantra to Ganesha, known as Vighnaharta, the remover of obstacles. “Gam” is his beej or seed syllable. In Hindu tradition Ganesha is remembered first, so this mantra is chanted before beginning new work, studies, journeys or any puja. It is short enough to repeat on a mala.",
         "about_hi": "“ॐ गं गणपतये नमः” विघ्नहर्ता गणेश जी का छोटा मंत्र है। “गं” उनका बीज अक्षर है। हिंदू परंपरा में सबसे पहले गणेश जी का स्मरण किया जाता है, इसलिए यह मंत्र नया कार्य, पढ़ाई, यात्रा या किसी भी पूजा से पहले जपा जाता है। यह इतना छोटा है कि माला पर आसानी से दोहराया जा सकता है।",
-        "video": "ymyI4-Q4deo",
+        "video": "ymyI4-Q4deo", "shared": True,
         "desc": "Om Gam Ganapataye Namah (Ganesh beej mantra) in Hindi with Roman transliteration, meaning, word-by-word gloss and how to chant it. Listen and count 108.",
     },
 ]
+
+from more_mantras import MORE  # noqa: E402
+MANTRAS += MORE
 
 HOW_EN = [
     "Sit comfortably with your back straight, and take a few slow breaths.",
@@ -233,6 +240,7 @@ def thumb(vid, title):
 
 # ---------------------------------------------------------------- mantra pages
 def mantra_page(m):
+    m.setdefault("shared", False)
     title = "%s Lyrics with Meaning (Hindi and English) | Divine Devotional Chants" % m["en"]
     path = m["slug"] + ".html"
     out = head(title, m["desc"], path)
@@ -267,6 +275,8 @@ def mantra_page(m):
     out += '    <section class="card mantra">\n      <h2 class="sec">%s</h2>\n' % bi("Listen", "सुनिए")
     if m["video"]:
         out += "      " + thumb(m["video"], m["en"]) + "\n"
+        if m.get("shared"):
+            out += '      <p class="l-en">This video includes this mantra along with others.</p>\n      <p class="l-hi" lang="hi">इस वीडियो में यह मंत्र अन्य मंत्रों के साथ शामिल है।</p>\n'
         out += '      <p class="actions"><a href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener noreferrer">%s</a></p>\n' % (
             m["video"], bi("Watch on YouTube ↗", "यूट्यूब पर देखें ↗"))
     else:
@@ -275,9 +285,12 @@ def mantra_page(m):
     out += "    </section>\n"
 
     out += '    <section>\n      <h2 class="sec center">%s</h2>\n      <div class="chips others">\n' % bi("More mantras", "और मंत्र")
-    for o in MANTRAS:
+    i = MANTRAS.index(m)
+    nearby = [MANTRAS[(i + k) % len(MANTRAS)] for k in range(1, 7)]
+    for o in nearby:
         if o["id"] != m["id"]:
             out += '        <a class="chip" href="%s.html">%s</a>\n' % (o["slug"], bi(esc(o["en"]), esc(o["hi"])))
+    out += '        <a class="chip" href="mantras.html">%s</a>\n' % bi("All mantras →", "सभी मंत्र →")
     out += "      </div>\n    </section>\n"
     out += '    <p class="note"><span class="l-en">The meanings here are short and simple, written in our own words. For deeper understanding or the correct way to chant, please learn from a teacher or elder.</span><span class="l-hi" lang="hi">यहाँ दिए अर्थ संक्षिप्त और सरल हैं, और हमारे अपने शब्दों में लिखे गए हैं। गहरी समझ या सही उच्चारण के लिए कृपया किसी गुरु या बड़े से सीखिए।</span></p>\n'
     out += "  </div>\n</main>\n"
@@ -341,6 +354,16 @@ def main():
         with open(os.path.join(ROOT, path), "w", encoding="utf-8") as f:
             f.write(content)
     print("wrote", len(pages), "pages")
+
+    # js/mantras-data.js (used by the Mantras list and the jaap counter)
+    rows = []
+    for m in MANTRAS:
+        rows.append({"id": m["id"], "name": m["en"], "hindi": m["hi"], "deva": m["deva"], "roman": m["roman"],
+                     "meaning": m["meaning_en"], "meaning_hi": m["meaning_hi"], "video": m["video"], "page": m["slug"]})
+    with open(os.path.join(ROOT, "js", "mantras-data.js"), "w", encoding="utf-8") as f:
+        f.write("// Generated by scripts/build_pages.py. Edit the script, not this file.\n"
+                "// Only traditional mantras or original lyrics belong here. Meanings are short summaries.\n"
+                "window.MANTRAS = " + json.dumps(rows, ensure_ascii=False, indent=2) + ";\n")
 
     # sitemap
     urls = ["", "jaap.html", "mantras.html"] + [m["slug"] + ".html" for m in MANTRAS] + ["about.html", "contact.html", "privacy.html"]
