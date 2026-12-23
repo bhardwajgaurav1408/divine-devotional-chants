@@ -321,14 +321,14 @@ ABOUT = [
 
 CONTACT = [
     ("Write to us", "हमें लिखिए",
-     "The easiest way to reach us is through the comments on our <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube channel</a>. We read them, though as a small channel we may take a few days to reply." % CHANNEL,
-     "हम तक पहुँचने का सबसे आसान तरीका हमारे <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">यूट्यूब चैनल</a> पर कमेंट करना है। हम उन्हें पढ़ते हैं, पर छोटा चैनल होने के कारण जवाब देने में कुछ दिन लग सकते हैं।" % CHANNEL),
+     "You can email us at <a href=\"mailto:contact@devotionalchants.in\">contact@devotionalchants.in</a> or comment on our <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube channel</a>. We read everything, though as a small channel we may take a few days to reply." % CHANNEL,
+     "आप हमें <a href=\"mailto:contact@devotionalchants.in\">contact@devotionalchants.in</a> पर ईमेल कर सकते हैं या हमारे <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">यूट्यूब चैनल</a> पर कमेंट कर सकते हैं। हम सब कुछ पढ़ते हैं, पर छोटा चैनल होने के कारण जवाब देने में कुछ दिन लग सकते हैं।" % CHANNEL),
     ("Found a mistake?", "कोई गलती मिली?",
      "If you notice a wrong word, spelling or meaning in any mantra page, please comment on the matching video or on the channel and name the page. We will check it and correct it.",
      "किसी मंत्र के पन्ने पर कोई गलत शब्द, वर्तनी या अर्थ दिखे तो कृपया संबंधित वीडियो या चैनल पर कमेंट करके पन्ने का नाम बताइए। हम जाँचकर सुधार देंगे।"),
     ("Remove my email", "मेरा ईमेल हटाइए",
-     "If you signed up for updates and want your email address removed, comment on the channel in the same way and we will delete it promptly. See our <a href=\"privacy.html\">privacy page</a> for details.",
-     "यदि आपने अपडेट के लिए साइन-अप किया था और ईमेल हटवाना चाहते हैं, तो इसी तरह चैनल पर कमेंट कीजिए, हम उसे तुरंत हटा देंगे। विवरण के लिए हमारा <a href=\"privacy.html\">गोपनीयता पन्ना</a> देखिए।"),
+     "If you signed up for updates and want your email address removed, email <a href=\"mailto:contact@devotionalchants.in\">contact@devotionalchants.in</a> or comment on the channel, and we will delete it promptly. See our <a href=\"privacy.html\">privacy page</a> for details.",
+     "यदि आपने अपडेट के लिए साइन-अप किया था और ईमेल हटवाना चाहते हैं, तो <a href=\"mailto:contact@devotionalchants.in\">contact@devotionalchants.in</a> पर ईमेल कीजिए या चैनल पर कमेंट कीजिए, हम उसे तुरंत हटा देंगे। विवरण के लिए हमारा <a href=\"privacy.html\">गोपनीयता पन्ना</a> देखिए।"),
     ("Suggest a mantra", "मंत्र सुझाइए",
      "Would you like a particular mantra, stotra or bhajan on the channel or this site? Tell us in the comments. We add traditional texts and our own original work only.",
      "क्या आप चाहते हैं कि चैनल या इस साइट पर कोई विशेष मंत्र, स्तोत्र या भजन आए? कमेंट में बताइए। हम केवल पारंपरिक पाठ और अपनी मौलिक रचनाएँ जोड़ते हैं।"),
