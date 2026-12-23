@@ -50,7 +50,7 @@
       "join.h": "Join the family 🙏", "join.p": "Subscribe on YouTube for new bhajans, mantras and kirtan every week.",
       "join.btn": "▶ Subscribe on YouTube",
 
-      "foot.yt": "YouTube channel", "foot.privacy": "Privacy",
+      "foot.yt": "YouTube channel", "foot.privacy": "Privacy", "foot.about": "About", "foot.contact": "Contact",
       "foot.note": "Shared in the spirit of faith and tradition. Not medical or professional advice.",
 
       "jaap.h": "Jaap Counter 📿", "jaap.sub": "Tap the circle once for each repetition. 108 taps make one mala.",
@@ -61,7 +61,7 @@
 
       "mantras.h": "Mantras & Meanings 🕉️", "mantras.sub": "Read, understand and chant along.",
       "mantras.note": "The meanings here are short and simple. For deeper understanding or the correct way to chant, please learn from a teacher or elder.",
-      "mantras.meaning": "Meaning:", "mantras.chant": "📿 Chant with counter", "mantras.listen": "▶ Listen on YouTube",
+      "mantras.meaning": "Meaning:", "mantras.chant": "📿 Chant with counter", "mantras.listen": "▶ Listen on YouTube", "mantras.page": "Full page →",
 
       "priv.h": "Privacy", "priv.updated": "Last updated: 22 December 2026",
       "priv.collect.h": "What we collect",
@@ -129,7 +129,7 @@
       "join.h": "परिवार से जुड़िए 🙏", "join.p": "हर हफ़्ते नए भजन, मंत्र और कीर्तन के लिए यूट्यूब पर सब्सक्राइब कीजिए।",
       "join.btn": "▶ यूट्यूब पर सब्सक्राइब करें",
 
-      "foot.yt": "यूट्यूब चैनल", "foot.privacy": "गोपनीयता",
+      "foot.yt": "यूट्यूब चैनल", "foot.privacy": "गोपनीयता", "foot.about": "हमारे बारे में", "foot.contact": "संपर्क",
       "foot.note": "श्रद्धा और परंपरा की भावना से साझा किया गया। यह चिकित्सा या पेशेवर सलाह नहीं है।",
 
       "jaap.h": "जाप काउंटर 📿", "jaap.sub": "हर जाप पर गोले को एक बार टैप कीजिए। 108 टैप से एक माला पूरी होती है।",
@@ -140,7 +140,7 @@
 
       "mantras.h": "मंत्र और अर्थ 🕉️", "mantras.sub": "पढ़िए, समझिए और साथ में जपिए।",
       "mantras.note": "यहाँ दिए अर्थ संक्षिप्त और सरल हैं। गहरी समझ या सही उच्चारण के लिए कृपया किसी गुरु या बड़े से सीखिए।",
-      "mantras.meaning": "अर्थ:", "mantras.chant": "📿 काउंटर के साथ जपें", "mantras.listen": "▶ यूट्यूब पर सुनें",
+      "mantras.meaning": "अर्थ:", "mantras.chant": "📿 काउंटर के साथ जपें", "mantras.listen": "▶ यूट्यूब पर सुनें", "mantras.page": "पूरा पन्ना →",
 
       "priv.h": "गोपनीयता", "priv.updated": "अंतिम अपडेट: 22 दिसंबर 2026",
       "priv.collect.h": "हम क्या लेते हैं",
