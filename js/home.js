@@ -75,7 +75,7 @@
       return (
         '<div class="video">' + player(v.id, v.title) +
           '<div class="info"><h3>' + esc(v.title) + "</h3>" +
-          '<a class="tag" href="' + watchUrl(v.id) + '" target="_blank" rel="noopener noreferrer">' + esc(t("video.watch")) + "</a></div>" +
+          '<a class="tag" href="' + watchUrl(v.id) + '" target="_blank" rel="noopener">' + esc(t("video.watch")) + "</a></div>" +
         "</div>"
       );
     }).join("");
@@ -123,7 +123,7 @@
         "<h3>" + esc(pick.title) + "</h3>" +
         "<p>" + esc(t("today.text")) + "</p>" +
         '<a class="btn btn-gold" href="jaap.html">' + esc(t("today.count")) + "</a> " +
-        '<a href="' + watchUrl(pick.id) + '" target="_blank" rel="noopener noreferrer">' + esc(t("today.yt")) + "</a>" +
+        '<a href="' + watchUrl(pick.id) + '" target="_blank" rel="noopener">' + esc(t("today.yt")) + "</a>" +
       "</div>";
 
     updated.textContent = data.updated && data.updated !== "seed"

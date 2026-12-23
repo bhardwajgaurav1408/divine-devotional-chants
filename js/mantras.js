@@ -5,7 +5,7 @@
   var hi = window.LANG === "hi";
   list.innerHTML = (window.MANTRAS || []).map(function (m) {
     var listen = m.video
-      ? '<a href="https://www.youtube.com/watch?v=' + encodeURIComponent(m.video) + '" target="_blank" rel="noopener noreferrer">' + esc(window.t("mantras.listen")) + "</a>"
+      ? '<a href="https://www.youtube.com/watch?v=' + encodeURIComponent(m.video) + '" target="_blank" rel="noopener">' + esc(window.t("mantras.listen")) + "</a>"
       : "";
     return (
       '<article class="card mantra" id="' + esc(m.id) + '">' +

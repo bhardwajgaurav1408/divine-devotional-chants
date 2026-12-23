@@ -218,7 +218,7 @@ NAV = """
 FOOT = """
 <footer class="site-footer">
   <div class="wrap">
-    <p>&copy; 2026 Divine Devotional Chants · <a href="about.html" data-i18n="foot.about">About</a> · <a href="contact.html" data-i18n="foot.contact">Contact</a> · <a href="privacy.html" data-i18n="foot.privacy">Privacy</a> · <a href="%(ch)s" target="_blank" rel="noopener noreferrer" data-i18n="foot.yt">YouTube channel</a></p>
+    <p>&copy; 2026 Divine Devotional Chants · <a href="about.html" data-i18n="foot.about">About</a> · <a href="contact.html" data-i18n="foot.contact">Contact</a> · <a href="privacy.html" data-i18n="foot.privacy">Privacy</a> · <a href="%(ch)s" target="_blank" rel="noopener" data-i18n="foot.yt">YouTube channel</a></p>
     <p data-i18n="foot.note">Shared in the spirit of faith and tradition. Not medical or professional advice.</p>
   </div>
 </footer>
@@ -279,11 +279,11 @@ def mantra_page(m):
         out += "      " + thumb(m["video"], m["en"]) + "\n"
         if m.get("shared"):
             out += '      <p class="l-en">This video includes this mantra along with others.</p>\n      <p class="l-hi" lang="hi">इस वीडियो में यह मंत्र अन्य मंत्रों के साथ शामिल है।</p>\n'
-        out += '      <p class="actions"><a href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener noreferrer">%s</a></p>\n' % (
+        out += '      <p class="actions"><a class="btn btn-red" href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener">%s</a></p>\n' % (
             m["video"], bi("Watch on YouTube ↗", "यूट्यूब पर देखें ↗"))
     else:
-        out += '      <p class="l-en">We have not published a video of this mantra yet. Visit our <a href="%s" target="_blank" rel="noopener noreferrer">YouTube channel</a> for more chants and kirtan.</p>\n' % CHANNEL
-        out += '      <p class="l-hi" lang="hi">इस मंत्र का वीडियो अभी नहीं आया है। और जाप व कीर्तन के लिए हमारा <a href="%s" target="_blank" rel="noopener noreferrer">यूट्यूब चैनल</a> देखिए।</p>\n' % CHANNEL
+        out += '      <p class="l-en">We have not published a video of this mantra yet. Visit our <a href="%s" target="_blank" rel="noopener">YouTube channel</a> for more chants and kirtan.</p>\n' % CHANNEL
+        out += '      <p class="l-hi" lang="hi">इस मंत्र का वीडियो अभी नहीं आया है। और जाप व कीर्तन के लिए हमारा <a href="%s" target="_blank" rel="noopener">यूट्यूब चैनल</a> देखिए।</p>\n' % CHANNEL
     out += "    </section>\n"
 
     out += '    <section>\n      <h2 class="sec center">%s</h2>\n      <div class="chips others">\n' % bi("More mantras", "और मंत्र")
@@ -321,8 +321,8 @@ ABOUT = [
 
 CONTACT = [
     ("Write to us", "हमें लिखिए",
-     "You can email us at <a href=\"mailto:contact@devotionalchants.in\">contact@devotionalchants.in</a> or comment on our <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube channel</a>. We read everything, though as a small channel we may take a few days to reply." % CHANNEL,
-     "आप हमें <a href=\"mailto:contact@devotionalchants.in\">contact@devotionalchants.in</a> पर ईमेल कर सकते हैं या हमारे <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">यूट्यूब चैनल</a> पर कमेंट कर सकते हैं। हम सब कुछ पढ़ते हैं, पर छोटा चैनल होने के कारण जवाब देने में कुछ दिन लग सकते हैं।" % CHANNEL),
+     "You can email us at <a href=\"mailto:contact@devotionalchants.in\">contact@devotionalchants.in</a> or comment on our <a href=\"%s\" target=\"_blank\" rel=\"noopener\">YouTube channel</a>. We read everything, though as a small channel we may take a few days to reply." % CHANNEL,
+     "आप हमें <a href=\"mailto:contact@devotionalchants.in\">contact@devotionalchants.in</a> पर ईमेल कर सकते हैं या हमारे <a href=\"%s\" target=\"_blank\" rel=\"noopener\">यूट्यूब चैनल</a> पर कमेंट कर सकते हैं। हम सब कुछ पढ़ते हैं, पर छोटा चैनल होने के कारण जवाब देने में कुछ दिन लग सकते हैं।" % CHANNEL),
     ("Found a mistake?", "कोई गलती मिली?",
      "If you notice a wrong word, spelling or meaning in any mantra page, please comment on the matching video or on the channel and name the page. We will check it and correct it.",
      "किसी मंत्र के पन्ने पर कोई गलत शब्द, वर्तनी या अर्थ दिखे तो कृपया संबंधित वीडियो या चैनल पर कमेंट करके पन्ने का नाम बताइए। हम जाँचकर सुधार देंगे।"),

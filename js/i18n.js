@@ -49,6 +49,7 @@
 
       "join.h": "Join the family 🙏", "join.p": "Subscribe on YouTube for new bhajans, mantras and kirtan every week.",
       "join.btn": "▶ Subscribe on YouTube",
+      "sub.btn": "▶ Subscribe", "share.wa": "Share on WhatsApp", "cta.h": "Enjoyed this chant? 🙏", "cta.p": "Hear it sung, and get a new mantra or kirtan every week. Subscribe on our YouTube channel — it is free.",
 
       "foot.yt": "YouTube channel", "foot.privacy": "Privacy", "foot.about": "About", "foot.contact": "Contact",
       "foot.note": "Shared in the spirit of faith and tradition. Not medical or professional advice.",
@@ -71,7 +72,7 @@
       "priv.where.h": "Where it is stored",
       "priv.where.p": "Your email address is stored in a Google Form and Google Sheet owned by this channel, so it is handled under Google's own privacy and security terms.",
       "priv.choices.h": "Your choices",
-      "priv.choices.p": "You can ask us at any time to delete your email address or to stop sending emails. Email us at <a href=\"mailto:contact@devotionalchants.in\">contact@devotionalchants.in</a> or use the comments on our <a href=\"https://www.youtube.com/@DivinedevotionalChants\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube channel</a> and we will remove you promptly.",
+      "priv.choices.p": "You can ask us at any time to delete your email address or to stop sending emails. Email us at <a href=\"mailto:contact@devotionalchants.in\">contact@devotionalchants.in</a> or use the comments on our <a href=\"https://www.youtube.com/@DivinedevotionalChants\" target=\"_blank\" rel=\"noopener\">YouTube channel</a> and we will remove you promptly.",
       "priv.jaap.h": "Jaap counter and settings",
       "priv.jaap.p": "Your jaap count, chosen mantra, day or night theme and language are saved only inside your own browser on your own device. They are never sent to us.",
       "priv.videos.h": "Videos",
@@ -128,6 +129,7 @@
 
       "join.h": "परिवार से जुड़िए 🙏", "join.p": "हर हफ़्ते नए भजन, मंत्र और कीर्तन के लिए यूट्यूब पर सब्सक्राइब कीजिए।",
       "join.btn": "▶ यूट्यूब पर सब्सक्राइब करें",
+      "sub.btn": "▶ सब्सक्राइब", "share.wa": "व्हाट्सऐप पर शेयर करें", "cta.h": "यह जाप अच्छा लगा? 🙏", "cta.p": "इसे सुनिए, और हर हफ़्ते नया मंत्र या कीर्तन पाइए। हमारे यूट्यूब चैनल को सब्सक्राइब कीजिए — यह मुफ़्त है।",
 
       "foot.yt": "यूट्यूब चैनल", "foot.privacy": "गोपनीयता", "foot.about": "हमारे बारे में", "foot.contact": "संपर्क",
       "foot.note": "श्रद्धा और परंपरा की भावना से साझा किया गया। यह चिकित्सा या पेशेवर सलाह नहीं है।",
@@ -150,7 +152,7 @@
       "priv.where.h": "कहाँ रखा जाता है",
       "priv.where.p": "आपका ईमेल पता इस चैनल के Google Form और Google Sheet में रखा जाता है, इसलिए उस पर Google की अपनी गोपनीयता और सुरक्षा शर्तें लागू होती हैं।",
       "priv.choices.h": "आपके अधिकार",
-      "priv.choices.p": "आप कभी भी कह सकते हैं कि आपका ईमेल पता हटा दिया जाए या ईमेल भेजना बंद किया जाए। <a href=\"mailto:contact@devotionalchants.in\">contact@devotionalchants.in</a> पर ईमेल कीजिए या हमारे <a href=\"https://www.youtube.com/@DivinedevotionalChants\" target=\"_blank\" rel=\"noopener noreferrer\">यूट्यूब चैनल</a> पर कमेंट कीजिए, हम आपको तुरंत हटा देंगे।",
+      "priv.choices.p": "आप कभी भी कह सकते हैं कि आपका ईमेल पता हटा दिया जाए या ईमेल भेजना बंद किया जाए। <a href=\"mailto:contact@devotionalchants.in\">contact@devotionalchants.in</a> पर ईमेल कीजिए या हमारे <a href=\"https://www.youtube.com/@DivinedevotionalChants\" target=\"_blank\" rel=\"noopener\">यूट्यूब चैनल</a> पर कमेंट कीजिए, हम आपको तुरंत हटा देंगे।",
       "priv.jaap.h": "जाप काउंटर और सेटिंग",
       "priv.jaap.p": "आपकी जाप गिनती, चुना हुआ मंत्र, दिन या रात की थीम और भाषा सिर्फ़ आपके अपने डिवाइस के ब्राउज़र में रहती हैं। ये हमें कभी नहीं भेजी जातीं।",
       "priv.videos.h": "वीडियो",

@@ -137,9 +137,12 @@ nav a:hover, nav a[aria-current="page"] { background: var(--gold); color: var(--
 .btn-gold { background: var(--gold); color: var(--maroon); }
 .btn-ghost { background: transparent; color: #fff; border: 2px solid #fff; }
 .btn-red { background: #ff0033; color: #fff; }
+.btn-wa { background: #25d366; color: #0b3d1e; }
+.nav-sub { background: #ff0033; color: #fff; padding: 6px 14px; border-radius: 999px; font-weight: 800; font-size: .9rem; text-decoration: none; white-space: nowrap; }
 /* Keep button text readable in both day and night themes */
 :root[data-theme] a.btn-gold { color: var(--maroon); }
-:root[data-theme] a.btn-ghost, :root[data-theme] a.btn-red { color: #fff; }
+:root[data-theme] a.btn-ghost, :root[data-theme] a.btn-red, :root[data-theme] a.nav-sub { color: #fff; }
+:root[data-theme] a.btn-wa { color: #0b3d1e; }
 
 main { padding: 48px 0 60px; }
 section + section { margin-top: 52px; }

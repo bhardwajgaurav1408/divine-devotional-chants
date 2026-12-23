@@ -32,3 +32,62 @@ window.esc = function (text) {
     });
   });
 })();
+
+
+// Growth helpers: Subscribe button in the header, WhatsApp share, and a
+// subscribe call-to-action at the end of every mantra page.
+(function () {
+  var SUB = (window.CHANNEL_URL || "") + "?sub_confirmation=1";
+  function tr(k, fb) { return window.t ? window.t(k) : fb; }
+
+  function shareUrl() {
+    var h1 = document.querySelector("h1");
+    var title = (h1 ? h1.textContent.trim() : document.title).replace(/\s+/g, " ");
+    var link = location.origin + location.pathname;
+    return "https://wa.me/?text=" + encodeURIComponent("🙏 " + title + "\n" + link);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var items = []; // [element, key, fallback]
+
+    // 1. Header Subscribe button
+    var nav = document.querySelector(".site-header nav");
+    if (nav && !nav.querySelector(".nav-sub")) {
+      var a = document.createElement("a");
+      a.className = "nav-sub"; a.href = SUB; a.target = "_blank"; a.rel = "noopener";
+      nav.insertBefore(a, nav.querySelector("#lang-btn") || null);
+      items.push([a, "sub.btn", "▶ Subscribe"]);
+    }
+
+    // 2. Mantra pages: share + subscribe call-to-action
+    var others = document.querySelector("main .chips.others");
+    if (document.querySelector("main .card.mantra") && others) {
+      var sec = document.createElement("section");
+      sec.innerHTML = '<div class="panel"><h2 id="cta-h"></h2><p id="cta-p"></p>' +
+        '<a class="btn btn-red" id="cta-sub" target="_blank" rel="noopener"></a>' +
+        '<a class="btn btn-wa" id="cta-wa" target="_blank" rel="noopener"></a></div>';
+      var anchor = others.closest("section");
+      anchor.parentNode.insertBefore(sec, anchor);
+      sec.querySelector("#cta-sub").href = SUB;
+      sec.querySelector("#cta-wa").href = shareUrl();
+      items.push([sec.querySelector("#cta-h"), "cta.h", "Enjoyed this chant? 🙏"]);
+      items.push([sec.querySelector("#cta-p"), "cta.p", ""]);
+      items.push([sec.querySelector("#cta-sub"), "join.btn", "▶ Subscribe on YouTube"]);
+      items.push([sec.querySelector("#cta-wa"), "share.wa", "Share on WhatsApp"]);
+    }
+
+    // 3. Home page: share next to the Subscribe button
+    var joinBtn = document.querySelector(".panel a.btn-red");
+    if (joinBtn && !document.getElementById("cta-wa")) {
+      joinBtn.href = SUB;
+      var w = document.createElement("a");
+      w.className = "btn btn-wa"; w.target = "_blank"; w.rel = "noopener"; w.href = shareUrl();
+      joinBtn.parentNode.appendChild(w);
+      items.push([w, "share.wa", "Share on WhatsApp"]);
+    }
+
+    function draw() { items.forEach(function (i) { i[0].textContent = tr(i[1], i[2]); }); }
+    draw();
+    document.addEventListener("langchange", draw);
+  });
+})();
