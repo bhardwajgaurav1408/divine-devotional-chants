@@ -13,6 +13,12 @@
   var elVibe = document.getElementById("vibe");
   var elShare = document.getElementById("share-jaap");
   var elDone = document.getElementById("mala-done");
+  // Use the phone's share sheet where available (WhatsApp, Instagram, Telegram and more).
+  if (window.DDC && window.DDC.canShare) {
+    elShare.setAttribute("data-i18n", "jaap.shareAny");
+    elShare.textContent = window.t("jaap.shareAny");
+    window.DDC.bindShare(elShare);
+  }
   var justFinished = false; // true right after a mala is completed, cleared on the next tap
 
   var mantras = window.MANTRAS || [];

@@ -40,6 +40,29 @@ window.esc = function (text) {
   var SUB = (window.CHANNEL_URL || "") + "?sub_confirmation=1";
   function tr(k, fb) { return window.t ? window.t(k) : fb; }
 
+  // Phone share sheet: where the browser supports it, the share buttons open the device's own
+  // share sheet (WhatsApp, Instagram, Telegram, Messages, copy link and so on). Other browsers
+  // keep the WhatsApp link, so the button always works.
+  var CAN_SHARE = typeof navigator.share === "function";
+  function shareKey() { return CAN_SHARE ? "share.any" : "share.wa"; }
+  window.DDC = window.DDC || {};
+  window.DDC.canShare = CAN_SHARE;
+  window.DDC.bindShare = function (el) {
+    if (!CAN_SHARE || el._shareBound) return;
+    el._shareBound = true;
+    el.classList.remove("btn-wa");
+    el.classList.add("btn-gold");
+    el.addEventListener("click", function (e) {
+      var q = el.href.split("?text=")[1];
+      if (!q) return;
+      e.preventDefault();
+      navigator.share({ text: decodeURIComponent(q) }).catch(function (err) {
+        // The visitor closing the sheet is not an error. Anything else falls back to WhatsApp.
+        if (!err || err.name !== "AbortError") window.open(el.href, "_blank", "noopener");
+      });
+    });
+  };
+
   function shareUrl() {
     var h1 = document.querySelector("h1") || document.querySelector("main h2");
     var title;
@@ -81,7 +104,8 @@ window.esc = function (text) {
       items.push([sec.querySelector("#cta-h"), "cta.h", "Enjoyed this chant? 🙏"]);
       items.push([sec.querySelector("#cta-p"), "cta.p", ""]);
       items.push([sec.querySelector("#cta-sub"), "join.btn", "▶ Subscribe on YouTube"]);
-      items.push([sec.querySelector("#cta-wa"), "share.wa", "Share on WhatsApp"]);
+      items.push([sec.querySelector("#cta-wa"), shareKey(), "Share on WhatsApp"]);
+      window.DDC.bindShare(sec.querySelector("#cta-wa"));
     }
 
     // 2b. Mantra list and Vrat & Festivals hub: the same share + subscribe box at the end of the page
@@ -98,7 +122,8 @@ window.esc = function (text) {
       items.push([sec2.querySelector("#cta-h"), "cta2.h", "Found this useful? 🙏"]);
       items.push([sec2.querySelector("#cta-p"), "cta2.p", ""]);
       items.push([sec2.querySelector("#cta-sub"), "join.btn", "▶ Subscribe on YouTube"]);
-      items.push([sec2.querySelector("#cta-wa"), "share.wa", "Share on WhatsApp"]);
+      items.push([sec2.querySelector("#cta-wa"), shareKey(), "Share on WhatsApp"]);
+      window.DDC.bindShare(sec2.querySelector("#cta-wa"));
     }
 
     // 3. Home page: share next to the Subscribe button
@@ -108,7 +133,8 @@ window.esc = function (text) {
       var w = document.createElement("a");
       w.className = "btn btn-wa"; w.target = "_blank"; w.rel = "noopener"; w.href = shareUrl();
       joinBtn.parentNode.appendChild(w);
-      items.push([w, "share.wa", "Share on WhatsApp"]);
+      items.push([w, shareKey(), "Share on WhatsApp"]);
+      window.DDC.bindShare(w);
     }
 
     function draw() { items.forEach(function (i) { i[0].textContent = tr(i[1], i[2]); }); }
