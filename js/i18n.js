@@ -82,7 +82,7 @@
       "priv.videos.h": "Videos",
       "priv.videos.p": "Videos play from YouTube only after you press play, using YouTube's privacy-enhanced player. YouTube's own privacy policy applies to videos you play.",
       "priv.host.h": "Hosting",
-      "priv.host.p": "This site is hosted on GitHub Pages. GitHub may keep standard server logs, such as IP addresses, under its own privacy statement. We also use Cloudflare Web Analytics to count page views. It sets no cookies and does not track individual visitors. The home page also asks Open-Meteo, a free weather service, for the current temperature of New Delhi. That request comes from your browser and carries no personal details beyond what any web request includes, such as your IP address.",
+      "priv.host.p": "This site is hosted on GitHub Pages. GitHub may keep standard server logs, such as IP addresses, under its own privacy statement. We also use Cloudflare Web Analytics to count page views. It sets no cookies and does not track individual visitors. The home page also asks Open-Meteo, a free weather service, for the current temperature of New Delhi. That request comes from your browser and carries no personal details beyond what any web request includes, such as your IP address. We also use Google AdSense to show ads. Google and its partners may use cookies or similar technology to show ads and measure them. You can manage this in your Google ad settings (adssettings.google.com) or in your browser.",
       "priv.changes.h": "Changes",
       "priv.changes.p": "If this page changes, the date above will change too."
     },
@@ -166,7 +166,7 @@
       "priv.videos.h": "वीडियो",
       "priv.videos.p": "वीडियो आपके प्ले दबाने के बाद ही यूट्यूब के प्राइवेसी-एन्हांस्ड प्लेयर से चलते हैं। आप जो वीडियो चलाते हैं उस पर यूट्यूब की अपनी गोपनीयता नीति लागू होती है।",
       "priv.host.h": "होस्टिंग",
-      "priv.host.p": "यह साइट GitHub Pages पर चलती है। GitHub अपने गोपनीयता कथन के अनुसार सामान्य सर्वर लॉग, जैसे आईपी पते, रख सकता है। हम पन्नों के व्यू गिनने के लिए Cloudflare Web Analytics भी इस्तेमाल करते हैं। यह कोई कुकी नहीं लगाता और अलग-अलग पाठकों को ट्रैक नहीं करता। होम पेज नई दिल्ली का मौजूदा तापमान दिखाने के लिए एक मुफ़्त मौसम सेवा Open-Meteo से भी पूछता है। यह अनुरोध आपके ब्राउज़र से जाता है और इसमें आपका कोई निजी विवरण नहीं होता, सिवाय उसके जो हर वेब अनुरोध के साथ जाता है, जैसे आईपी पता।",
+      "priv.host.p": "यह साइट GitHub Pages पर चलती है। GitHub अपने गोपनीयता कथन के अनुसार सामान्य सर्वर लॉग, जैसे आईपी पते, रख सकता है। हम पन्नों के व्यू गिनने के लिए Cloudflare Web Analytics भी इस्तेमाल करते हैं। यह कोई कुकी नहीं लगाता और अलग-अलग पाठकों को ट्रैक नहीं करता। होम पेज नई दिल्ली का मौजूदा तापमान दिखाने के लिए एक मुफ़्त मौसम सेवा Open-Meteo से भी पूछता है। यह अनुरोध आपके ब्राउज़र से जाता है और इसमें आपका कोई निजी विवरण नहीं होता, सिवाय उसके जो हर वेब अनुरोध के साथ जाता है, जैसे आईपी पता। हम विज्ञापन दिखाने के लिए Google AdSense का भी इस्तेमाल करते हैं। Google और उसके साझेदार विज्ञापन दिखाने और मापने के लिए कुकी या ऐसी ही तकनीक इस्तेमाल कर सकते हैं। आप इसे अपनी Google विज्ञापन सेटिंग (adssettings.google.com) या अपने ब्राउज़र में नियंत्रित कर सकते हैं।",
       "priv.changes.h": "बदलाव",
       "priv.changes.p": "इस पन्ने में कोई बदलाव होगा तो ऊपर की तारीख भी बदल जाएगी।"
     }
