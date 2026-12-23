@@ -1,7 +1,7 @@
 // Shared helpers: theme toggle (day / night) and small utilities.
 window.CHANNEL_URL = "https://www.youtube.com/@DivinedevotionalChants";
 // Social pages. Put a handle (like "yourname") or a full link here. Empty = not shown.
-window.SOCIAL = { instagram: "", facebook: "" };
+window.SOCIAL = { instagram: "https://www.instagram.com/divinedevotionalchants/", facebook: "https://www.facebook.com/DivineDevotionalChants" };
 
 window.esc = function (text) {
   return String(text == null ? "" : text)
