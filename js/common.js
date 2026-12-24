@@ -108,15 +108,6 @@ window.esc = function (text) {
   document.addEventListener("DOMContentLoaded", function () {
     var items = []; // [element, key, fallback]
 
-    // 1. Header Subscribe button
-    var nav = document.querySelector(".site-header nav");
-    if (nav && !nav.querySelector(".nav-sub")) {
-      var a = document.createElement("a");
-      a.className = "nav-sub"; a.href = SUB; a.target = "_blank"; a.rel = "noopener";
-      nav.insertBefore(a, nav.querySelector("#lang-btn") || null);
-      items.push([a, "sub.btn", "▶ Subscribe"]);
-    }
-
     // 2. Mantra pages: share + subscribe call-to-action
     var others = document.querySelector("main .chips.others");
     if (document.querySelector("main .card.mantra") && others) {
@@ -190,7 +181,7 @@ window.esc = function (text) {
     var nav = document.querySelector(".site-header nav");
     if (nav) {
       var before = nav.querySelector("#lang-btn");
-      [[window.CHANNEL_URL, YT, "YouTube"], [ig, IG, "Instagram"], [fb, FB, "Facebook"]].forEach(function (x) {
+      [[window.CHANNEL_URL + "?sub_confirmation=1", YT, "YouTube"], [ig, IG, "Instagram"], [fb, FB, "Facebook"]].forEach(function (x) {
         if (!x[0]) return;
         var a = document.createElement("a");
         a.className = "nav-soc"; a.href = x[0]; a.target = "_blank"; a.rel = "noopener"; a.title = x[2];
