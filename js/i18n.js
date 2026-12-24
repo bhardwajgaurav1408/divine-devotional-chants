@@ -52,7 +52,7 @@
       "join.btn": "▶ Subscribe on YouTube",
       "sub.btn": "▶ Subscribe", "share.wa": "Share on WhatsApp", "share.any": "📤 Share", "cta2.h": "Found this useful? 🙏", "cta2.p": "Share it with family and friends, and subscribe on YouTube for a new mantra or kirtan every week.", "cta.h": "Enjoyed this chant? 🙏", "cta.p": "Hear it sung, and get a new mantra or kirtan every week. Subscribe on our YouTube channel — it is free.",
 
-      "foot.yt": "YouTube channel", "foot.privacy": "Privacy", "foot.about": "About", "foot.contact": "Contact", "foot.fest": "Vrat & Festivals",
+      "foot.app": "📱 Free App", "app.h": "Get the free Devotional Chants app", "app.p": "Panchang, jaap counter and mantras on your phone. Works offline. No download from a store.", "app.btn": "Open app →", "foot.yt": "YouTube channel", "foot.privacy": "Privacy", "foot.about": "About", "foot.contact": "Contact", "foot.fest": "Vrat & Festivals",
       "vrat.today": "Today", "vrat.tomorrow": "Tomorrow", "vrat.in": "in {n} days", "vrat.home.h": "Coming up: vrat and festivals", "vrat.all": "Full vrat and festival calendar →", "vrat.none": "No date found in the next year.", "vrat.view": "Read the guide →",
       "foot.note": "Shared in the spirit of faith and tradition. Not medical or professional advice.",
 
@@ -143,7 +143,7 @@
       "join.btn": "▶ यूट्यूब पर सब्सक्राइब करें",
       "sub.btn": "▶ सब्सक्राइब", "share.wa": "व्हाट्सऐप पर शेयर करें", "share.any": "📤 शेयर करें", "cta2.h": "यह पेज काम का लगा? 🙏", "cta2.p": "इसे परिवार और दोस्तों को भेजिए, और हर हफ़्ते नए मंत्र या कीर्तन के लिए YouTube पर सब्सक्राइब कीजिए।", "cta.h": "यह जाप अच्छा लगा? 🙏", "cta.p": "इसे सुनिए, और हर हफ़्ते नया मंत्र या कीर्तन पाइए। हमारे यूट्यूब चैनल को सब्सक्राइब कीजिए — यह मुफ़्त है।",
 
-      "foot.yt": "यूट्यूब चैनल", "foot.privacy": "गोपनीयता", "foot.about": "हमारे बारे में", "foot.contact": "संपर्क", "foot.fest": "व्रत और त्योहार",
+      "foot.app": "📱 फ्री ऐप", "app.h": "फ्री Devotional Chants ऐप पाइए", "app.p": "पंचांग, जाप काउंटर और मंत्र अपने फ़ोन पर। ऑफ़लाइन भी चलता है। स्टोर से डाउनलोड नहीं करना।", "app.btn": "ऐप खोलें →", "foot.yt": "यूट्यूब चैनल", "foot.privacy": "गोपनीयता", "foot.about": "हमारे बारे में", "foot.contact": "संपर्क", "foot.fest": "व्रत और त्योहार",
       "vrat.today": "आज", "vrat.tomorrow": "कल", "vrat.in": "{n} दिन में", "vrat.home.h": "आगे आने वाले: व्रत और त्योहार", "vrat.all": "पूरा व्रत और त्योहार कैलेंडर →", "vrat.none": "अगले एक साल में कोई तिथि नहीं मिली।", "vrat.view": "विधि पढ़िए →",
       "foot.note": "श्रद्धा और परंपरा की भावना से साझा किया गया। यह चिकित्सा या पेशेवर सलाह नहीं है।",
 

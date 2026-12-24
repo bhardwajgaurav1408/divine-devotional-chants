@@ -661,3 +661,12 @@ h1, h2, .logo, .stat b { font-family: "Cinzel", "Noto Sans Devanagari", "Mukta",
 .hist-backup summary { cursor: pointer; font-weight: 700; color: var(--maroon); }
 :root[data-theme="night"] .hist-backup summary { color: var(--gold); }
 .hist-backup textarea { display: block; width: 100%; box-sizing: border-box; margin: 8px 0; padding: 8px; border: 2px solid var(--border); border-radius: 12px; background: var(--card); color: var(--text); font: .8rem/1.4 monospace; resize: vertical; }
+
+/* App banner (homepage) */
+.app-banner { display: flex; align-items: center; gap: 14px; margin: 18px 0 8px; padding: 14px 18px; border-radius: var(--radius); background: var(--card); border: 2px solid var(--gold); text-decoration: none; color: inherit; box-shadow: 0 6px 18px rgba(122, 18, 51, 0.12); }
+.app-banner-ico { font-size: 2rem; line-height: 1; }
+.app-banner-txt { flex: 1; min-width: 0; }
+.app-banner-txt b { display: block; }
+.app-banner-txt small { color: var(--muted); }
+.app-banner-go { background: var(--gold); color: var(--maroon); font-weight: 700; padding: 8px 14px; border-radius: 999px; white-space: nowrap; }
+@media (max-width: 560px) { .app-banner { flex-wrap: wrap; } .app-banner-go { width: 100%; text-align: center; } }
