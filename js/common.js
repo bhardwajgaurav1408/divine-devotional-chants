@@ -190,7 +190,7 @@ window.esc = function (text) {
     var nav = document.querySelector(".site-header nav");
     if (nav) {
       var before = nav.querySelector("#lang-btn");
-      [[window.CHANNEL_URL, YT, "YouTube"], [ig, IG, "Instagram"], [fb, FB, "Facebook"]].forEach(function (x) {
+      [[ig, IG, "Instagram"], [fb, FB, "Facebook"]].forEach(function (x) {
         if (!x[0]) return;
         var a = document.createElement("a");
         a.className = "nav-soc"; a.href = x[0]; a.target = "_blank"; a.rel = "noopener"; a.title = x[2];
