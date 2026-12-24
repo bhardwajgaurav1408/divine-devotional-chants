@@ -642,3 +642,22 @@ h1, h2, .logo, .stat b { font-family: "Cinzel", "Noto Sans Devanagari", "Mukta",
 .hero-art.m2 { display: none; }
 .hero-art.lotus { left: 4%; bottom: 70px; }
 @media (max-width: 860px) { .hero:before { right: -200px; opacity: .35; } .hero h1 { font-size: 1.9rem; } }
+
+/* Jaap history */
+.hist { max-width: 460px; margin: 22px auto 0; }
+.hist h2 { text-align: center; margin: 0 0 4px; font-size: 1.3rem; }
+.hist > .sub { text-align: center; }
+.hist-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 9px 2px; border-bottom: 1px dashed var(--border); }
+.hist-k { color: var(--muted); }
+.hist-v { text-align: right; color: var(--saffron-deep); }
+:root[data-theme="night"] .hist-v { color: var(--gold); }
+.hist-chart { display: flex; align-items: flex-end; justify-content: space-between; gap: 6px; height: 128px; margin: 16px 0 12px; padding: 0 2px; }
+.hist-col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 4px; min-width: 0; }
+.hist-bar { display: block; width: 100%; max-width: 34px; border-radius: 8px 8px 3px 3px; background: linear-gradient(180deg, #fb8500, #d90368); }
+.hist-bar.zero { background: var(--border); }
+.hist-n { font-size: .7rem; color: var(--muted); min-height: 1em; }
+.hist-d { font-size: .75rem; color: var(--muted); }
+.hist-backup { margin-top: 14px; text-align: left; }
+.hist-backup summary { cursor: pointer; font-weight: 700; color: var(--maroon); }
+:root[data-theme="night"] .hist-backup summary { color: var(--gold); }
+.hist-backup textarea { display: block; width: 100%; box-sizing: border-box; margin: 8px 0; padding: 8px; border: 2px solid var(--border); border-radius: 12px; background: var(--card); color: var(--text); font: .8rem/1.4 monospace; resize: vertical; }
