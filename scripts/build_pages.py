@@ -193,9 +193,10 @@ def head(title, desc, path, extra=""):
   <meta property="og:title" content="%(t)s">
   <meta property="og:description" content="%(d)s">
   <meta property="og:url" content="%(u)s">
-  <link rel="stylesheet" href="css/style.css?v=20261224f">
-  <script src="js/i18n.js?v=20261224f"></script>
-  <script src="js/common.js?v=20261224f"></script>%(x)s
+  <link rel="icon" href="img/logo-96.jpg" type="image/jpeg"><link rel="apple-touch-icon" href="img/logo-192.png">
+  <link rel="stylesheet" href="css/style.css?v=20261224g">
+  <script src="js/i18n.js?v=20261224g"></script>
+  <script src="js/common.js?v=20261224g"></script>%(x)s
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "28534f9547704511b624e8828991e6af"}'></script>
   <meta name="google-adsense-account" content="ca-pub-6557393036085106">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6557393036085106" crossorigin="anonymous"></script>
@@ -207,7 +208,7 @@ def head(title, desc, path, extra=""):
 NAV = """
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="index.html">🪔 Divine Devotional Chants</a>
+    <a class="logo" href="index.html"><img class="logo-img" src="img/logo-96.jpg" width="36" height="36" alt=""> Divine Devotional Chants</a>
     <nav>
       <a href="index.html" data-i18n="nav.home">Home</a>
       <a href="jaap.html" data-i18n="nav.jaap">Jaap Counter</a>
@@ -300,7 +301,7 @@ def mantra_page(m):
     out += "      </div>\n    </section>\n"
     out += '    <p class="note"><span class="l-en">The meanings here are short and simple, written in our own words. For deeper understanding or the correct way to chant, please learn from a teacher or elder.</span><span class="l-hi" lang="hi">यहाँ दिए अर्थ संक्षिप्त और सरल हैं, और हमारे अपने शब्दों में लिखे गए हैं। गहरी समझ या सही उच्चारण के लिए कृपया किसी गुरु या बड़े से सीखिए।</span></p>\n'
     out += "  </div>\n</main>\n"
-    out += foot('\n<script src="js/player.js?v=20261224f"></script>')
+    out += foot('\n<script src="js/player.js?v=20261224g"></script>')
     return path, out
 
 
@@ -352,7 +353,7 @@ def text_page(path, title_en, title_hi, desc, sections):
 
 # ---------------------------------------------------------------- vrat and festival pages
 def vrat_scripts():
-    return '\n<script src="js/panchang.js?v=20261224f"></script>\n<script src="js/vrats-data.js?v=20261224f"></script>\n<script src="js/vrat.js?v=20261224f"></script>'
+    return '\n<script src="js/panchang.js?v=20261224g"></script>\n<script src="js/vrats-data.js?v=20261224g"></script>\n<script src="js/vrat.js?v=20261224g"></script>'
 
 
 def vrat_page(v):
@@ -388,7 +389,7 @@ def vrat_page(v):
     out += '        <a class="chip" href="festivals.html">%s</a>\n      </div>\n    </section>\n' % bi("Full calendar →", "पूरा कैलेंडर →")
     out += '    <p class="note"><span class="l-en">Traditions differ by family and region. This page is a simple guide, not a substitute for advice from your family priest or elders.</span><span class="l-hi" lang="hi">परंपराएँ परिवार और क्षेत्र के अनुसार भिन्न होती हैं। यह पन्ना एक सरल मार्गदर्शिका है, आपके पारिवारिक पंडित या बड़ों की सलाह का विकल्प नहीं।</span></p>\n'
     out += "  </div>\n</main>\n"
-    out += foot(vrat_scripts() + '\n<script src="js/player.js?v=20261224f"></script>')
+    out += foot(vrat_scripts() + '\n<script src="js/player.js?v=20261224g"></script>')
     return path, out
 
 
