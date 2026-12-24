@@ -386,11 +386,11 @@ h2 { text-align: center; font-size: 1.7rem; margin: 0 0 8px; color: var(--maroon
 .tap .num { font-size: 4.2rem; font-weight: 900; line-height: 1; }
 .tap .of { font-size: 1rem; opacity: 0.95; }
 
-.stats { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
-.stat { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 8px 16px; min-width: 110px; }
-.stat b { display: block; font-size: 1.4rem; color: var(--saffron-deep); }
-:root[data-theme="night"] .stat b { color: var(--gold); }
-.stat span { font-size: 0.82rem; color: var(--muted); }
+.jstats { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.jstat { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 8px 16px; min-width: 110px; }
+.jstat b { display: block; font-size: 1.4rem; color: var(--saffron-deep); }
+:root[data-theme="night"] .jstat b { color: var(--gold); }
+.jstat span { font-size: 0.82rem; color: var(--muted); }
 
 .small-btn {
   font: inherit;

@@ -11,6 +11,8 @@
   var elSelect = document.getElementById("mantra-select");
   var elLine = document.getElementById("mantra-line");
   var elVibe = document.getElementById("vibe");
+  // Only Android phones can really vibrate (iPhones and computers cannot), so hide the switch elsewhere.
+  if (!navigator.vibrate || !/Android/i.test(navigator.userAgent)) elVibe.style.display = "none";
   var elShare = document.getElementById("share-jaap");
   var elDone = document.getElementById("mala-done");
   // Use the phone's share sheet where available (WhatsApp, Instagram, Telegram and more).
