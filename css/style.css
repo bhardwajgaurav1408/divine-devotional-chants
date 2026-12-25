@@ -670,3 +670,14 @@ h1, h2, .logo, .stat b { font-family: "Cinzel", "Noto Sans Devanagari", "Mukta",
 .app-banner-txt small { color: var(--muted); }
 .app-banner-go { background: var(--gold); color: var(--maroon); font-weight: 700; padding: 8px 14px; border-radius: 999px; white-space: nowrap; }
 @media (max-width: 560px) { .app-banner { flex-wrap: wrap; } .app-banner-go { width: 100%; text-align: center; } }
+
+/* Verse of the day (Gita) on the home banner */
+.gita { max-width: 780px; margin: 16px auto 8px; background: #fffbea; border: 3px solid #ffd23f; border-radius: 22px; padding: 18px 26px; box-shadow: 0 14px 34px rgba(60, 0, 30, .3); }
+.gita-ref { display: inline-block; background: #7a1233; color: #ffd23f; border-radius: 999px; padding: 4px 14px; font-size: .85rem; letter-spacing: .5px; font-weight: 700; }
+.gita-sa { margin: 8px 0 6px; font-family: "Noto Sans Devanagari", "Mukta", serif; white-space: pre-line; font-weight: 700; line-height: 1.55; font-size: 1.45rem; color: #7a1233; }
+.hero .gita-mean { margin: 6px auto 0; max-width: 680px; line-height: 1.6; color: #3a1a14; font-size: 1.02rem; }
+:root[data-theme="night"] .gita { background: #2a1220; border-color: #ffd23f; }
+:root[data-theme="night"] .gita-sa { color: #ffd23f; }
+:root[data-theme="night"] .hero .gita-mean { color: #fbe9d4; }
+.eyebrow { text-align: center; margin: 0 0 4px; font-size: 1.05rem; color: #fb8500; letter-spacing: .5px; text-shadow: none; }
+@media (max-width: 600px) { .gita-sa { font-size: 1.15rem; } .gita { padding: 14px 16px; } }
