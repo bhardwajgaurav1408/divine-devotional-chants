@@ -711,3 +711,13 @@ body.app-open { overflow: hidden; }
 .app-b.sms { background: #1877f2; color: #fff; }
 .app-b.mail { background: #6b4a2b; color: #fff; }
 .app-msg { font-size: .85rem; min-height: 1.2em; margin: 10px 0 0; }
+
+/* Phones (iPhone and Android): one clean header row. The logo sits on top, and the menu is a single
+   swipeable row. Social icons leave the header on phones; they stay in the footer. */
+@media (max-width: 720px) {
+  .site-header .wrap { flex-wrap: wrap; row-gap: 6px; }
+  .site-header nav { width: 100%; flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-bottom: 2px; }
+  .site-header nav::-webkit-scrollbar { display: none; }
+  .site-header nav > * { flex: 0 0 auto; white-space: nowrap; }
+  .site-header nav .nav-soc:not(.nav-app) { display: none; }
+}
