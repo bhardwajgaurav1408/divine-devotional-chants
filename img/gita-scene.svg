@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="196 40 226 235" fill="#000">
+  <g transform="translate(0 0)">
+    <!-- Arjuna, kneeling, looking up -->
+    <path d="M205 268 Q214 252 240 250 L286 252 Q302 256 300 268 Z"/>
+    <path d="M236 254 Q230 224 242 205 L282 205 Q294 226 288 254 Z"/>
+    <path d="M242 210 Q234 186 244 168 L254 160 L277 160 Q288 172 285 192 L281 210 Z"/>
+    <path d="M257 148 L272 148 L275 163 L255 163 Z"/>
+    <ellipse cx="268" cy="139" rx="13" ry="15" transform="rotate(-18 268 139)"/>
+    <path d="M280 134 L289 139 L281 143 Z"/>
+    <circle cx="254" cy="127" r="8"/>
+    <path d="M277 172 Q298 180 303 199 L296 205 Q289 192 272 187 Z"/>
+    <circle cx="299" cy="201" r="6"/>
+    <path d="M236 172 L224 150 L231 145 L247 166 Z"/>
+    <g stroke="#000" stroke-width="2" fill="none" stroke-linecap="round">
+      <path d="M226 148 L216 128"/><path d="M229 146 L222 125"/><path d="M232 145 L229 123"/>
+    </g>
+    <path d="M214 124 L218 130 L212 130 Z M221 121 L224 127 L218 127 Z M228 119 L231 125 L225 125 Z"/>
+    <!-- Krishna, standing, blessing -->
+    <path d="M336 177 Q324 218 320 268 L394 268 Q390 218 374 177 Z"/>
+    <path d="M320 268 Q312 262 316 248 Q322 256 326 262 Z"/>
+    <ellipse cx="334" cy="268" rx="13" ry="4"/><ellipse cx="380" cy="268" rx="13" ry="4"/>
+    <path d="M340 130 Q335 152 339 178 L373 178 Q377 152 371 130 Z"/>
+    <path d="M350 114 L363 114 L365 132 L348 132 Z"/>
+    <ellipse cx="356" cy="102" rx="12" ry="14"/>
+    <path d="M345 103 L343 99 L347 97 Z"/>
+    <path d="M344 92 L346 78 L351 86 L356 74 L361 86 L366 78 L368 92 Z"/>
+    <path d="M358 76 Q362 58 352 50" stroke="#000" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <ellipse cx="351" cy="50" rx="6" ry="8"/>
+    <path d="M342 128 L318 133 L292 122 L285 114 L278 120 L286 132 L314 151 L344 147 Z"/>
+    <circle cx="282" cy="116" r="6"/>
+    <path d="M370 130 Q386 150 385 178 L377 180 Q375 156 366 142 Z"/>
+    <path d="M372 134 Q402 148 414 180 Q394 168 378 154 Z"/>
+    <path d="M318 178 L330 178 L326 215 L320 215 Z"/>
+  </g>
+</svg>
