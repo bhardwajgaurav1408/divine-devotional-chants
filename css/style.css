@@ -681,3 +681,13 @@ h1, h2, .logo, .stat b { font-family: "Cinzel", "Noto Sans Devanagari", "Mukta",
 :root[data-theme="night"] .hero .gita-mean { color: #fbe9d4; }
 .eyebrow { text-align: center; margin: 0 0 4px; font-size: 1.05rem; color: #fb8500; letter-spacing: .5px; text-shadow: none; }
 @media (max-width: 600px) { .gita-sa { font-size: 1.15rem; } .gita { padding: 14px 16px; } }
+
+/* Gita verse card: Krishna and Arjuna scene as background */
+.gita { position: relative; overflow: hidden; background: radial-gradient(ellipse 300px 150px at 50% 62%, #ffd45e 0, #ffe9ab 45%, rgba(255, 251, 234, 0) 100%), #fffbea; }
+.gita > * { position: relative; z-index: 2; }
+.gita:before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: #5a0d26; opacity: .2; -webkit-mask: url(../img/gita-scene.svg) center bottom / auto 100% no-repeat; mask: url(../img/gita-scene.svg) center bottom / auto 100% no-repeat; }
+.gita .gita-sa { text-shadow: 0 0 6px #fffbea, 0 0 12px #fffbea; }
+.hero .gita-mean { text-shadow: 0 0 6px #fffbea, 0 0 10px #fffbea; font-weight: 600; }
+:root[data-theme="night"] .gita { background: radial-gradient(ellipse 300px 150px at 50% 62%, #8a6420 0, #4a3020 45%, rgba(42, 18, 32, 0) 100%), #2a1220; }
+:root[data-theme="night"] .gita:before { background: #07030a; opacity: .7; }
+:root[data-theme="night"] .gita .gita-sa, :root[data-theme="night"] .hero .gita-mean { text-shadow: 0 0 6px #2a1220, 0 0 10px #2a1220; }
