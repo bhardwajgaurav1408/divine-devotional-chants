@@ -207,3 +207,36 @@ window.esc = function (text) {
     }
   });
 })();
+
+// Install: register the site worker, and on phones the banner's button opens the browser's own
+// install prompt. Where the browser gives no prompt (iPhone, desktop Safari) it keeps the WhatsApp share.
+(function () {
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(function () {});
+  var deferred = null;
+  var MOBILE = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+  var standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  function banner() { return document.querySelector(".app-banner"); }
+  function label() {
+    var b = banner(); if (!b || !deferred) return;
+    var go = b.querySelector(".app-banner-go");
+    if (go) go.textContent = window.t ? window.t("app.install") : "Install app →";
+  }
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    if (!MOBILE || standalone) return;
+    deferred = e;
+    label();
+  });
+  window.addEventListener("appinstalled", function () {
+    deferred = null; var b = banner(); if (b) b.hidden = true;
+  });
+  document.addEventListener("langchange", label);
+  document.addEventListener("click", function (ev) {
+    var b = ev.target.closest && ev.target.closest(".app-banner");
+    if (!b || !deferred) return;
+    ev.preventDefault();
+    var p = deferred; deferred = null;
+    p.prompt();
+    p.userChoice.finally(function () { label(); });
+  });
+})();
