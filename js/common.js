@@ -207,3 +207,81 @@ window.esc = function (text) {
     }
   });
 })();
+
+/* Install + share sheet: opens from the header phone icon and from any link to app.devotionalchants.in */
+(function () {
+  var APP = "https://app.devotionalchants.in";
+  var PHONE = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>';
+  var T = {
+    en: { h: "Install the free app", p: "Panchang, 108-bead jaap counter and mantra meanings on your phone. Works offline.",
+      inst: "1. Install on your phone", instNote: "The app page opens. Tap “Install app” there (Android, Chrome). On iPhone: tap Share in Safari, then “Add to Home Screen”.",
+      go: "Install app", share: "2. Share with someone", native: "Share…", wa: "WhatsApp", sms: "SMS", mail: "Email", copy: "Copy link", copied: "Link copied", failed: "Could not copy. Link: " + APP, close: "Close",
+      msg: "Free Divine Devotional Chants app: daily Panchang, jaap counter and mantra meanings. Install it here: " + APP, subj: "Free Devotional Chants app" },
+    hi: { h: "फ्री ऐप इंस्टॉल करें", p: "पंचांग, 108 मनकों का जाप काउंटर और मंत्रों के अर्थ, आपके फ़ोन पर। ऑफ़लाइन भी चलता है।",
+      inst: "1. अपने फ़ोन पर इंस्टॉल करें", instNote: "ऐप का पेज खुलेगा। वहाँ “ऐप इंस्टॉल करें” दबाइए (Android, Chrome)। iPhone पर: Safari में Share दबाइए, फिर “Add to Home Screen”।",
+      go: "ऐप इंस्टॉल करें", share: "2. किसी और के साथ साझा करें", native: "साझा करें…", wa: "WhatsApp", sms: "SMS", mail: "ईमेल", copy: "लिंक कॉपी करें", copied: "लिंक कॉपी हो गया", failed: "कॉपी नहीं हुआ। लिंक: " + APP, close: "बंद करें",
+      msg: "फ्री Divine Devotional Chants ऐप: रोज़ का पंचांग, जाप काउंटर और मंत्रों के अर्थ। यहाँ से इंस्टॉल करें: " + APP, subj: "फ्री Devotional Chants ऐप" }
+  };
+  function L() { return T[window.LANG === "hi" ? "hi" : "en"]; }
+  var modal = null;
+
+  function build() {
+    var t = L();
+    if (!modal) {
+      modal = document.createElement("div");
+      modal.id = "app-modal"; modal.className = "app-modal"; modal.hidden = true;
+      document.body.appendChild(modal);
+    }
+    var canNative = typeof navigator.share === "function";
+    var enc = encodeURIComponent;
+    modal.innerHTML = '<div class="app-sheet" role="dialog" aria-modal="true" aria-labelledby="app-h">' +
+      '<button type="button" class="app-x" data-k="close" aria-label="' + t.close + '">×</button>' +
+      '<h2 id="app-h">📱 ' + t.h + '</h2><p class="app-lead">' + t.p + '</p>' +
+      '<h3>' + t.inst + '</h3><p class="app-note">' + t.instNote + '</p>' +
+      '<a class="btn btn-gold app-go" href="' + APP + '" target="_blank" rel="noopener">' + t.go + ' →</a>' +
+      '<h3>' + t.share + '</h3><div class="app-share">' +
+      (canNative ? '<button type="button" class="app-b" data-k="native">' + t.native + '</button>' : '') +
+      '<a class="app-b wa" href="https://wa.me/?text=' + enc(t.msg) + '" target="_blank" rel="noopener">' + t.wa + '</a>' +
+      '<a class="app-b sms" href="sms:?&body=' + enc(t.msg) + '">' + t.sms + '</a>' +
+      '<a class="app-b mail" href="mailto:?subject=' + enc(t.subj) + '&body=' + enc(t.msg) + '">' + t.mail + '</a>' +
+      '<button type="button" class="app-b" data-k="copy">' + t.copy + '</button>' +
+      '</div><p class="app-msg" id="app-msg" aria-live="polite"></p></div>';
+  }
+  function open() {
+    build(); modal.hidden = false; document.body.classList.add("app-open");
+    var x = modal.querySelector(".app-x"); if (x) x.focus();
+  }
+  function close() { if (modal) modal.hidden = true; document.body.classList.remove("app-open"); }
+
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+  document.addEventListener("click", function (e) {
+    var inModal = modal && e.target.closest && e.target.closest("#app-modal");
+    if (inModal) {
+      if (e.target === modal) return close();
+      var k = e.target.closest("[data-k]");
+      if (!k) return;
+      var t = L(), msg = document.getElementById("app-msg");
+      if (k.dataset.k === "close") close();
+      else if (k.dataset.k === "native") navigator.share({ title: "Divine Devotional Chants", text: t.msg }).catch(function () {});
+      else if (k.dataset.k === "copy") {
+        var ok = function () { msg.textContent = t.copied; };
+        var no = function () { msg.textContent = t.failed; };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(APP).then(ok, no); else no();
+      }
+      return;
+    }
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+    var opener = e.target.closest && e.target.closest("[data-open-app], a[href^='https://app.devotionalchants.in']");
+    if (opener) { e.preventDefault(); open(); }
+  });
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var nav = document.querySelector(".site-header nav");
+    if (nav && !nav.querySelector(".nav-app")) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "nav-soc nav-app"; b.setAttribute("data-open-app", "");
+      b.title = "Install free app"; b.setAttribute("aria-label", "Install free app"); b.innerHTML = PHONE;
+      nav.insertBefore(b, nav.querySelector("#lang-btn") || null);
+    }
+  });
+})();

@@ -691,3 +691,23 @@ h1, h2, .logo, .stat b { font-family: "Cinzel", "Noto Sans Devanagari", "Mukta",
 :root[data-theme="night"] .gita { background: radial-gradient(ellipse 300px 150px at 50% 62%, #8a6420 0, #4a3020 45%, rgba(42, 18, 32, 0) 100%), #2a1220; }
 :root[data-theme="night"] .gita:before { background: #07030a; opacity: .7; }
 :root[data-theme="night"] .gita .gita-sa, :root[data-theme="night"] .hero .gita-mean { text-shadow: 0 0 6px #2a1220, 0 0 10px #2a1220; }
+
+/* Install + share sheet (header icon and app links) */
+.nav-app { background: var(--gold) !important; color: var(--maroon) !important; border: 0; cursor: pointer; }
+.app-modal { position: fixed; inset: 0; z-index: 1000; background: rgba(40, 0, 15, .55); display: flex; align-items: center; justify-content: center; padding: 16px; }
+.app-modal[hidden] { display: none; }
+body.app-open { overflow: hidden; }
+.app-sheet { position: relative; background: #fffbea; color: #3a1a14; max-width: 460px; width: 100%; max-height: 90vh; overflow: auto; border-radius: 22px; padding: 22px 22px 18px; border: 3px solid #ffd23f; box-shadow: 0 20px 50px rgba(0, 0, 0, .4); }
+:root[data-theme="night"] .app-sheet { background: #2a1220; color: #fbe9d4; }
+.app-sheet h2 { margin: 0 0 6px; font-size: 1.3rem; color: #7a1233; padding-right: 28px; }
+.app-sheet h3 { margin: 16px 0 6px; font-size: 1rem; color: #7a1233; }
+:root[data-theme="night"] .app-sheet h2, :root[data-theme="night"] .app-sheet h3 { color: #ffd23f; }
+.app-lead, .app-note { font-size: .92rem; line-height: 1.5; margin: 0 0 8px; }
+.app-x { position: absolute; top: 6px; right: 12px; background: none; border: 0; font-size: 1.7rem; line-height: 1; cursor: pointer; color: inherit; }
+.app-go { display: inline-block; margin-top: 4px; }
+.app-share { display: flex; flex-wrap: wrap; gap: 8px; }
+.app-b { border: 0; cursor: pointer; text-decoration: none; padding: 9px 14px; border-radius: 999px; font-weight: 700; font-size: .9rem; background: #7a1233; color: #fff; font-family: inherit; display: inline-block; }
+.app-b.wa { background: #25d366; color: #fff; }
+.app-b.sms { background: #1877f2; color: #fff; }
+.app-b.mail { background: #6b4a2b; color: #fff; }
+.app-msg { font-size: .85rem; min-height: 1.2em; margin: 10px 0 0; }
