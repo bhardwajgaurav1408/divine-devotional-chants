@@ -721,3 +721,15 @@ body.app-open { overflow: hidden; }
   .site-header nav > * { flex: 0 0 auto; white-space: nowrap; }
   .site-header nav .nav-soc:not(.nav-app) { display: none; }
 }
+/* Myth or truth card (home, under the Gita verse) */
+.myth { max-width: 780px; margin: 12px auto 8px; background: #fff; border: 2px dashed #7a1233; border-radius: 18px; padding: 14px 22px; color: #3a1a14; }
+.myth[hidden] { display: none; }
+.myth-head { margin: 0 0 6px; font-size: .8rem; letter-spacing: .6px; font-weight: 700; color: #7a1233; text-transform: uppercase; }
+.myth-claim { margin: 0 0 6px; font-weight: 700; font-size: 1.05rem; line-height: 1.5; }
+.myth-truth { margin: 0 0 6px; line-height: 1.6; }
+.myth-src { margin: 0; font-size: .82rem; opacity: .75; }
+:root[data-theme="night"] .myth { background: #2a1220; color: #f4e6d2; border-color: #ffd23f; }
+.hero .myth p { color: #3a1a14; }
+.hero .myth .myth-head { color: #7a1233; }
+:root[data-theme="night"] .hero .myth p { color: #f4e6d2; }
+:root[data-theme="night"] .hero .myth .myth-head { color: #ffd23f; }

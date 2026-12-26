@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1, "type": "folk", "reviewed": false,
+    "myth": { "en": "A sneeze or a cat crossing your path stops your work for the day.", "hi": "छींक आना या बिल्ली का रास्ता काटना, दिन का काम रोक देता है।" },
+    "truth": { "en": "A common household omen. It is not in any scripture, and you can let it go and carry on.", "hi": "यह घरेलू अंधविश्वास है। किसी शास्त्र में इसका उल्लेख नहीं है। इसे छोड़कर अपना काम करें।" },
+    "source": "Folk belief, not from scripture."
+  },
+  {
+    "id": 2, "type": "folk", "reviewed": false,
+    "myth": { "en": "Sweeping after sunset invites poverty into the home.", "hi": "सूर्यास्त के बाद झाड़ू लगाने से घर में दरिद्रता आती है।" },
+    "truth": { "en": "A custom passed down in many families, with no fixed rule in scripture. Practice differs by household and region.", "hi": "कई परिवारों में चली आ रही परंपरा है। शास्त्रों में इसका कोई निश्चित नियम नहीं है। अलग-अलग घरों और क्षेत्रों में चलन अलग है।" },
+    "source": "Household custom, not a scriptural rule."
+  },
+  {
+    "id": 3, "type": "folk", "reviewed": false,
+    "myth": { "en": "If you cry during puja, your prayer is rejected.", "hi": "पूजा के समय रोने से प्रार्थना अस्वीकार हो जाती है।" },
+    "truth": { "en": "Tears of devotion are often described as a sign of deep bhakti. No scripture says prayer fails because you cried.", "hi": "भक्ति में आए आँसुओं को गहरी भक्ति का लक्षण माना गया है। किसी शास्त्र में नहीं लिखा कि रोने से प्रार्थना विफल होती है।" },
+    "source": "Folk belief. Bhakti literature treats tears of devotion as sincere."
+  },
+  {
+    "id": 4, "type": "folk", "reviewed": false,
+    "myth": { "en": "Dreaming of a snake always means danger or death.", "hi": "सपने में साँप दिखना हमेशा खतरे या मृत्यु का संकेत है।" },
+    "truth": { "en": "Dream meanings are a folk tradition and vary widely. They are not a fixed rule of scripture.", "hi": "सपनों का अर्थ लोक-परंपरा का विषय है और हर जगह अलग है। यह शास्त्र का अटल नियम नहीं है।" },
+    "source": "Folk belief, not from scripture."
+  },
+  {
+    "id": 5, "type": "folk", "reviewed": false,
+    "myth": { "en": "A red thread tied on the wrist removes all troubles.", "hi": "कलाई पर लाल धागा बाँधने से सारी परेशानियाँ दूर हो जाती हैं।" },
+    "truth": { "en": "The sacred thread (kalava) is a blessing and a reminder of your vow. It is not a guarantee against all troubles.", "hi": "कलावा आशीर्वाद और संकल्प की याद का प्रतीक है। यह हर परेशानी से बचाने की गारंटी नहीं है।" },
+    "source": "Ritual meaning as practised; the thread is a symbol, not a guarantee."
+  },
+  {
+    "id": 6, "type": "folk", "reviewed": false,
+    "myth": { "en": "A lemon and chilli hung at the door block the evil eye.", "hi": "दरवाज़े पर नींबू-मिर्ची लटकाने से बुरी नज़र नहीं लगती।" },
+    "truth": { "en": "A widespread folk practice. It is not described in scripture, and it is a personal choice.", "hi": "यह लोक-प्रचलित प्रथा है। शास्त्रों में इसका वर्णन नहीं है। यह व्यक्तिगत चुनाव है।" },
+    "source": "Folk practice, not from scripture."
+  },
+  {
+    "id": 7, "type": "folk", "reviewed": false,
+    "myth": { "en": "Wearing a rudraksha bead guarantees success.", "hi": "रुद्राक्ष पहनने से सफलता की गारंटी मिलती है।" },
+    "truth": { "en": "Rudraksha is worn as a reminder of devotion and discipline. No text promises success because of it.", "hi": "रुद्राक्ष भक्ति और संयम की याद के लिए पहना जाता है। किसी ग्रंथ में इससे सफलता का वादा नहीं है।" },
+    "source": "Folk belief. Rudraksha is traditionally worn as a devotional aid."
+  },
+  {
+    "id": 8, "type": "folk", "reviewed": false,
+    "myth": { "en": "Japa only counts if you use exactly 108 beads, otherwise it is wasted.", "hi": "जप केवल 108 मनकों की माला से ही गिना जाता है, नहीं तो व्यर्थ जाता है।" },
+    "truth": { "en": "108 is a traditional count and the mala is a counting aid. Sincere japa with any count, or even silent japa, is valued.", "hi": "108 परंपरागत गिनती है और माला गिनने का साधन है। किसी भी संख्या में किया गया सच्चा जप, या मौन जप, भी मूल्यवान है।" },
+    "source": "Tradition of the mala; the number is customary, not a condition for merit."
+  },
+  {
+    "id": 9, "type": "scripture", "reviewed": false,
+    "myth": { "en": "You must offer expensive gifts to win God's favour.", "hi": "भगवान की कृपा पाने के लिए महंगे उपहार चढ़ाने ज़रूरी हैं।" },
+    "truth": { "en": "Krishna says he accepts even a leaf, a flower, a fruit or water, if offered with devotion.", "hi": "श्रीकृष्ण कहते हैं कि भक्ति से दिया गया पत्ता, फूल, फल या जल भी वे स्वीकार करते हैं।" },
+    "source": "Bhagavad Gita 9.26"
+  },
+  {
+    "id": 10, "type": "scripture", "reviewed": false,
+    "myth": { "en": "To be spiritual, you must give up your job and your duties.", "hi": "आध्यात्मिक बनने के लिए नौकरी और कर्तव्य छोड़ने होंगे।" },
+    "truth": { "en": "Krishna tells Arjuna to perform his prescribed duty. Action done without attachment to the result is the path.", "hi": "श्रीकृष्ण अर्जुन से अपना नियत कर्म करने को कहते हैं। फल की आसक्ति छोड़कर किया गया कर्म ही मार्ग है।" },
+    "source": "Bhagavad Gita 3.8"
+  },
+  {
+    "id": 11, "type": "scripture", "reviewed": false,
+    "myth": { "en": "Extreme fasting and staying awake all night make you devout.", "hi": "अत्यधिक उपवास और रातभर जागना भक्ति का प्रमाण है।" },
+    "truth": { "en": "The Gita advises moderation in food, sleep and effort. Extremes are not the path to yoga.", "hi": "गीता भोजन, नींद और परिश्रम में संतुलन की सलाह देती है। अति मार्ग नहीं है।" },
+    "source": "Bhagavad Gita 6.16"
+  },
+  {
+    "id": 12, "type": "scripture", "reviewed": false,
+    "myth": { "en": "God lives only in temples and holy places.", "hi": "भगवान केवल मंदिरों और तीर्थों में रहते हैं।" },
+    "truth": { "en": "Krishna says the Lord dwells in the heart of all beings. The heart is the place of meeting, not only the temple.", "hi": "श्रीकृष्ण कहते हैं कि ईश्वर सभी प्राणियों के हृदय में वास करते हैं। मिलन का स्थान हृदय है, केवल मंदिर नहीं।" },
+    "source": "Bhagavad Gita 18.61"
+  },
+  {
+    "id": 13, "type": "scripture", "reviewed": false,
+    "myth": { "en": "Only monks and renunciates can read or follow the Gita.", "hi": "गीता केवल संन्यासी ही पढ़ और अपना सकते हैं।" },
+    "truth": { "en": "The Gita is spoken to Arjuna, a warrior with family and duties. It is meant for people living their everyday lives.", "hi": "गीता अर्जुन को सुनाई गई है, जो एक योद्धा और गृहस्थ थे। यह रोज़मर्रा का जीवन जीने वालों के लिए है।" },
+    "source": "Bhagavad Gita, chapters 1 and 2 (the setting of the dialogue)"
+  },
+  {
+    "id": 14, "type": "folk", "reviewed": false,
+    "myth": { "en": "You must read all 700 verses of the Gita in one sitting to get its benefit.", "hi": "गीता का लाभ पाने के लिए 700 श्लोक एक ही बैठक में पढ़ने होंगे।" },
+    "truth": { "en": "Read a few verses a day and reflect on them. Regular, thoughtful reading matters more than finishing quickly.", "hi": "रोज़ कुछ श्लोक पढ़कर उन पर मनन करें। नियमित और सोच-समझकर पढ़ना जल्दी खत्म करने से ज़्यादा मूल्यवान है।" },
+    "source": "Common belief; the text itself recommends steady practice."
+  },
+  {
+    "id": 15, "type": "folk", "reviewed": false,
+    "myth": { "en": "Starting a journey on a particular weekday always brings misfortune.", "hi": "किसी खास दिन यात्रा शुरू करने से हमेशा अशुभ होता है।" },
+    "truth": { "en": "Day-based travel rules are customs in some families. They vary by region and are not a universal rule.", "hi": "कुछ परिवारों में दिन के हिसाब से यात्रा के नियम माने जाते हैं। ये प्रथाएँ क्षेत्र के अनुसार बदलती हैं।" },
+    "source": "Regional custom, not a universal rule."
+  },
+  {
+    "id": 16, "type": "folk", "reviewed": false,
+    "myth": { "en": "Cutting your hair on a Thursday is unlucky.", "hi": "गुरुवार को बाल कटवाना अशुभ है।" },
+    "truth": { "en": "Some families observe this custom. It is not a rule in any scripture, and many families do not follow it.", "hi": "कुछ परिवार इसे मानते हैं। यह किसी शास्त्र का नियम नहीं है, और बहुत से परिवार इसे नहीं मानते।" },
+    "source": "Family custom, not from scripture."
+  },
+  {
+    "id": 17, "type": "folk", "reviewed": false,
+    "myth": { "en": "A mantra works only if it is chanted loudly.", "hi": "मंत्र तभी असरदार है जब ज़ोर से बोला जाए।" },
+    "truth": { "en": "Traditions describe loud, whispered and silent japa. Silent japa is a recognised practice, and no tradition says it fails.", "hi": "परंपराओं में ऊँचे स्वर, धीमे स्वर और मौन, तीनों तरह के जप बताए गए हैं। मौन जप भी स्वीकृत है।" },
+    "source": "Traditions of japa (vaikhari, upamsu, manasa). Reviewer to confirm the reference."
+  },
+  {
+    "id": 18, "type": "folk", "reviewed": false,
+    "myth": { "en": "Black clothes are always inauspicious.", "hi": "काले कपड़े हमेशा अशुभ होते हैं।" },
+    "truth": { "en": "The meaning of colours changes by region, season and occasion. There is no universal rule.", "hi": "रंगों का अर्थ क्षेत्र, मौसम और अवसर के अनुसार बदलता है। इसका कोई सार्वभौमिक नियम नहीं है।" },
+    "source": "Cultural custom, varies by region."
+  },
+  {
+    "id": 19, "type": "folk", "reviewed": false,
+    "myth": { "en": "A bird entering the house brings a death in the family.", "hi": "घर में पक्षी घुसने से परिवार में मृत्यु होती है।" },
+    "truth": { "en": "A folk omen. It has no basis in scripture and is not a prediction.", "hi": "यह लोक-मान्यता है। इसका शास्त्रों में आधार नहीं है और यह कोई भविष्यवाणी नहीं है।" },
+    "source": "Folk belief, not from scripture."
+  },
+  {
+    "id": 20, "type": "folk", "reviewed": false,
+    "myth": { "en": "Yawning during puja lets bad spirits enter.", "hi": "पूजा में जम्हाई लेने से बुरी आत्माएँ प्रवेश करती हैं।" },
+    "truth": { "en": "A folk belief. Yawning is a body reflex, and it does not undo a prayer.", "hi": "यह लोक-मान्यता है। जम्हाई शरीर की स्वाभाविक क्रिया है और इससे प्रार्थना व्यर्थ नहीं होती।" },
+    "source": "Folk belief, not from scripture."
+  },
+  {
+    "id": 21, "type": "folk", "reviewed": false,
+    "myth": { "en": "A mirror that breaks brings seven years of bad luck.", "hi": "टूटा हुआ शीशा सात साल का दुर्भाग्य लाता है।" },
+    "truth": { "en": "A widely told superstition from folk culture. It is not in Indian scripture.", "hi": "यह लोक-संस्कृति में प्रचलित अंधविश्वास है। यह भारतीय शास्त्रों में नहीं है।" },
+    "source": "Folk superstition, not from scripture."
+  },
+  {
+    "id": 22, "type": "folk", "reviewed": false,
+    "myth": { "en": "A crow calling outside means guests are coming.", "hi": "बाहर कौवे के बोलने का अर्थ है कि मेहमान आने वाले हैं।" },
+    "truth": { "en": "A pleasant folk omen. It is a belief, not a fact, and it is not in scripture.", "hi": "यह लोक-मान्यता है। यह तथ्य नहीं, विश्वास है, और शास्त्रों में इसका उल्लेख नहीं है।" },
+    "source": "Folk belief, not from scripture."
+  },
+  {
+    "id": 23, "type": "folk", "reviewed": false,
+    "myth": { "en": "Taking a coin left at a shrine brings luck.", "hi": "मंदिर में रखा सिक्का उठाने से भाग्य खुलता है।" },
+    "truth": { "en": "Offerings at a shrine belong to the temple or to those who keep it. Taking them is not a source of blessing.", "hi": "मंदिर में चढ़ावा मंदिर या उसकी देखभाल करने वालों का होता है। उसे लेने से आशीर्वाद नहीं मिलता।" },
+    "source": "Temple practice and common sense; reviewer to confirm local custom."
+  },
+  {
+    "id": 24, "type": "folk", "reviewed": false,
+    "myth": { "en": "Prayers are heard only if said in Sanskrit.", "hi": "प्रार्थना तभी सुनी जाती है जब वह संस्कृत में हो।" },
+    "truth": { "en": "Tulsidas wrote the Ramcharitmanas in Awadhi, a local language, and it is one of the most loved devotional texts.", "hi": "तुलसीदास ने रामचरितमानस अवधी भाषा में लिखा, और यह सबसे प्रिय भक्ति-ग्रंथों में से एक है।" },
+    "source": "Tulsidas, Ramcharitmanas (composed in Awadhi)."
+  },
+  {
+    "id": 25, "type": "folk", "reviewed": false,
+    "myth": { "en": "Fasting every Monday is required, or your prayers fail.", "hi": "हर सोमवार उपवास ज़रूरी है, नहीं तो प्रार्थना असफल होती है।" },
+    "truth": { "en": "Fasting days are a personal vow in many traditions. Nothing says prayers fail without it.", "hi": "कई परंपराओं में उपवास व्यक्तिगत संकल्प है। कहीं नहीं लिखा कि उपवास न करने से प्रार्थना असफल होती है।" },
+    "source": "Personal vow in many traditions; no universal rule."
+  },
+  {
+    "id": 26, "type": "folk", "reviewed": false,
+    "myth": { "en": "Eating during an eclipse is always forbidden, and it harms you.", "hi": "ग्रहण के दौरान खाना हमेशा वर्जित है और इससे नुकसान होता है।" },
+    "truth": { "en": "Eclipse customs vary by tradition and family. Health guidance is a separate matter; follow your family's custom and your doctor's advice.", "hi": "ग्रहण की प्रथाएँ परंपरा और परिवार के अनुसार अलग हैं। स्वास्थ्य संबंधी सलाह अलग विषय है; परिवार की परंपरा और डॉक्टर की सलाह मानें।" },
+    "source": "Regional and family custom; health advice is separate."
+  },
+  {
+    "id": 27, "type": "folk", "reviewed": false,
+    "myth": { "en": "Breaking a coconut at a temple guarantees your wish is granted.", "hi": "मंदिर में नारियल तोड़ने से मनोकामना पूरी होती है।" },
+    "truth": { "en": "Breaking a coconut is an offering of humility and surrender. It is not a guarantee of any wish.", "hi": "नारियल तोड़ना विनम्रता और समर्पण का भाव है। यह किसी मनोकामना की गारंटी नहीं है।" },
+    "source": "Ritual meaning as practised; not a guarantee."
+  },
+  {
+    "id": 28, "type": "scripture", "reviewed": false,
+    "myth": { "en": "Devotion must be shown with the right words, or the Lord will not listen.", "hi": "भक्ति सही शब्दों में होनी चाहिए, नहीं तो भगवान नहीं सुनते।" },
+    "truth": { "en": "Krishna says the one who offers with a devoted heart is accepted. The sincerity of the heart is what matters.", "hi": "श्रीकृष्ण कहते हैं कि जो भक्ति से हृदय से अर्पित करता है, वह स्वीकार होता है। हृदय की सच्चाई ही मायने रखती है।" },
+    "source": "Bhagavad Gita 9.26"
+  }
+]
