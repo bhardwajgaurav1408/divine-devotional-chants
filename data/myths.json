@@ -2,7 +2,7 @@
   {
     "id": 1,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "A sneeze or a cat crossing your path stops your work for the day.",
       "hi": "छींक आना या बिल्ली का रास्ता काटना, दिन का काम रोक देता है।"
@@ -19,7 +19,7 @@
   {
     "id": 2,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "Sweeping after sunset invites poverty into the home.",
       "hi": "सूर्यास्त के बाद झाड़ू लगाने से घर में दरिद्रता आती है।"
@@ -36,7 +36,7 @@
   {
     "id": 3,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "If you cry during puja, your prayer is rejected.",
       "hi": "पूजा के समय रोने से प्रार्थना अस्वीकार हो जाती है।"
@@ -53,7 +53,7 @@
   {
     "id": 4,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "Dreaming of a snake always means danger or death.",
       "hi": "सपने में साँप दिखना हमेशा खतरे या मृत्यु का संकेत है।"
@@ -70,7 +70,7 @@
   {
     "id": 5,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "A red thread tied on the wrist removes all troubles.",
       "hi": "कलाई पर लाल धागा बाँधने से सारी परेशानियाँ दूर हो जाती हैं।"
@@ -87,7 +87,7 @@
   {
     "id": 6,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "A lemon and chilli hung at the door block the evil eye.",
       "hi": "दरवाज़े पर नींबू-मिर्ची लटकाने से बुरी नज़र नहीं लगती।"
@@ -104,7 +104,7 @@
   {
     "id": 7,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "Wearing a rudraksha bead guarantees success.",
       "hi": "रुद्राक्ष पहनने से सफलता की गारंटी मिलती है।"
@@ -121,7 +121,7 @@
   {
     "id": 8,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "Japa only counts if you use exactly 108 beads, otherwise it is wasted.",
       "hi": "जप केवल 108 मनकों की माला से ही गिना जाता है, नहीं तो व्यर्थ जाता है।"
@@ -138,7 +138,7 @@
   {
     "id": 9,
     "type": "scripture",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "You must offer expensive gifts to win God's favour.",
       "hi": "भगवान की कृपा पाने के लिए महंगे उपहार चढ़ाने ज़रूरी हैं।"
@@ -155,7 +155,7 @@
   {
     "id": 10,
     "type": "scripture",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "To be spiritual, you must give up your job and your duties.",
       "hi": "आध्यात्मिक बनने के लिए नौकरी और कर्तव्य छोड़ने होंगे।"
@@ -172,7 +172,7 @@
   {
     "id": 11,
     "type": "scripture",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "Extreme fasting and staying awake all night make you devout.",
       "hi": "अत्यधिक उपवास और रातभर जागना भक्ति का प्रमाण है।"
@@ -189,7 +189,7 @@
   {
     "id": 12,
     "type": "scripture",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "God lives only in temples and holy places.",
       "hi": "भगवान केवल मंदिरों और तीर्थों में रहते हैं।"
@@ -206,7 +206,7 @@
   {
     "id": 13,
     "type": "scripture",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "Only monks and renunciates can read or follow the Gita.",
       "hi": "गीता केवल संन्यासी ही पढ़ और अपना सकते हैं।"
@@ -223,7 +223,7 @@
   {
     "id": 14,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "You must read all 700 verses of the Gita in one sitting to get its benefit.",
       "hi": "गीता का लाभ पाने के लिए 700 श्लोक एक ही बैठक में पढ़ने होंगे।"
@@ -240,7 +240,7 @@
   {
     "id": 15,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "Starting a journey on a particular weekday always brings misfortune.",
       "hi": "किसी खास दिन यात्रा शुरू करने से हमेशा अशुभ होता है।"
@@ -257,7 +257,7 @@
   {
     "id": 16,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "Cutting your hair on a Thursday is unlucky.",
       "hi": "गुरुवार को बाल कटवाना अशुभ है।"
@@ -274,7 +274,7 @@
   {
     "id": 17,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "A mantra works only if it is chanted loudly.",
       "hi": "मंत्र तभी असरदार है जब ज़ोर से बोला जाए।"
@@ -291,7 +291,7 @@
   {
     "id": 18,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "Black clothes are always inauspicious.",
       "hi": "काले कपड़े हमेशा अशुभ होते हैं।"
@@ -308,7 +308,7 @@
   {
     "id": 19,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "A bird entering the house brings a death in the family.",
       "hi": "घर में पक्षी घुसने से परिवार में मृत्यु होती है।"
@@ -325,7 +325,7 @@
   {
     "id": 20,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "Yawning during puja lets bad spirits enter.",
       "hi": "पूजा में जम्हाई लेने से बुरी आत्माएँ प्रवेश करती हैं।"
@@ -342,7 +342,7 @@
   {
     "id": 21,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "A mirror that breaks brings seven years of bad luck.",
       "hi": "टूटा हुआ शीशा सात साल का दुर्भाग्य लाता है।"
@@ -359,7 +359,7 @@
   {
     "id": 22,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "A crow calling outside means guests are coming.",
       "hi": "बाहर कौवे के बोलने का अर्थ है कि मेहमान आने वाले हैं।"
@@ -376,7 +376,7 @@
   {
     "id": 23,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "Taking a coin left at a shrine brings luck.",
       "hi": "मंदिर में रखा सिक्का उठाने से भाग्य खुलता है।"
@@ -393,7 +393,7 @@
   {
     "id": 24,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "Prayers are heard only if said in Sanskrit.",
       "hi": "प्रार्थना तभी सुनी जाती है जब वह संस्कृत में हो।"
@@ -410,7 +410,7 @@
   {
     "id": 25,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "Fasting every Monday is required, or your prayers fail.",
       "hi": "हर सोमवार उपवास ज़रूरी है, नहीं तो प्रार्थना असफल होती है।"
@@ -427,7 +427,7 @@
   {
     "id": 26,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "Eating during an eclipse is always forbidden, and it harms you.",
       "hi": "ग्रहण के दौरान खाना हमेशा वर्जित है और इससे नुकसान होता है।"
@@ -444,7 +444,7 @@
   {
     "id": 27,
     "type": "folk",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "Breaking a coconut at a temple guarantees your wish is granted.",
       "hi": "मंदिर में नारियल तोड़ने से मनोकामना पूरी होती है।"
@@ -461,7 +461,7 @@
   {
     "id": 28,
     "type": "scripture",
-    "reviewed": false,
+    "reviewed": true,
     "myth": {
       "en": "Devotion must be shown with the right words, or the Lord will not listen.",
       "hi": "भक्ति सही शब्दों में होनी चाहिए, नहीं तो भगवान नहीं सुनते।"
