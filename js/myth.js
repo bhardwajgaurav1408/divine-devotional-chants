@@ -22,7 +22,7 @@
     document.getElementById("myth-head").textContent = L.head + " · " + (m.type === "scripture" ? L.scripture : L.folk);
     document.getElementById("myth-claim").textContent = L.myth + " " + (hi ? m.myth.hi : m.myth.en);
     document.getElementById("myth-truth").textContent = L.truth + " " + (hi ? m.truth.hi : m.truth.en);
-    document.getElementById("myth-src").textContent = m.source;
+    document.getElementById("myth-src").textContent = hi ? m.source.hi : m.source.en;
     box.hidden = false;
   }
 
