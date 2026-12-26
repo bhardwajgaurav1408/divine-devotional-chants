@@ -75,7 +75,7 @@
       "mantras.note": "The meanings here are short and simple. For deeper understanding or the correct way to chant, please learn from a teacher or elder.",
       "mantras.meaning": "Meaning:", "mantras.chant": "📿 Chant with counter", "mantras.listen": "▶ Listen on YouTube", "mantras.page": "Full page →",
 
-      "priv.h": "Privacy", "priv.updated": "Last updated: 24 December 2026",
+      "priv.h": "Privacy", "priv.updated": "Last updated: 24 December 2026", "myth.h": "Myth or truth", "myth.sub": "Common beliefs, checked against the scriptures. One is shown on the home page each day.", "myth.folk": "Folk belief", "myth.scr": "What scripture says", "myth.m": "Myth:", "myth.t": "Truth:", "myth.none": "New entries are coming soon.", "myth.home": "See all myths →",
       "priv.collect.h": "What we collect",
       "priv.collect.p": "<strong>Email address, only if you choose to sign up.</strong> We ask for nothing else: no name, phone number or location.",
       "priv.why.h": "Why we collect it",
@@ -166,7 +166,7 @@
       "mantras.note": "यहाँ दिए अर्थ संक्षिप्त और सरल हैं। गहरी समझ या सही उच्चारण के लिए कृपया किसी गुरु या बड़े से सीखिए।",
       "mantras.meaning": "अर्थ:", "mantras.chant": "📿 काउंटर के साथ जपें", "mantras.listen": "▶ यूट्यूब पर सुनें", "mantras.page": "पूरा पन्ना →",
 
-      "priv.h": "गोपनीयता", "priv.updated": "अंतिम अपडेट: 24 दिसंबर 2026",
+      "priv.h": "गोपनीयता", "priv.updated": "अंतिम अपडेट: 24 दिसंबर 2026", "myth.h": "मिथक या सच", "myth.sub": "प्रचलित मान्यताएँ, शास्त्रों के आधार पर परखी गई। हर दिन होम पेज पर एक दिखाई जाती है।", "myth.folk": "लोक-मान्यता", "myth.scr": "शास्त्र क्या कहते हैं", "myth.m": "मान्यता:", "myth.t": "सच:", "myth.none": "जल्द ही नई प्रविष्टियाँ आएँगी।", "myth.home": "सभी मिथक देखें →",
       "priv.collect.h": "हम क्या लेते हैं",
       "priv.collect.p": "<strong>सिर्फ़ ईमेल पता, और वह भी तभी जब आप खुद साइन-अप करें।</strong> इसके अलावा हम कुछ नहीं माँगते: न नाम, न फ़ोन नंबर, न स्थान।",
       "priv.why.h": "क्यों लेते हैं",

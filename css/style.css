@@ -733,3 +733,13 @@ body.app-open { overflow: hidden; }
 .hero .myth .myth-head { color: #7a1233; }
 :root[data-theme="night"] .hero .myth p { color: #f4e6d2; }
 :root[data-theme="night"] .hero .myth .myth-head { color: #ffd23f; }
+
+/* Myth list page */
+.myth-all { margin: 8px 0 0; text-align: right; font-size: .9rem; }
+.myth-all a { color: var(--maroon); font-weight: 700; }
+.myth-list { display: grid; gap: 14px; }
+.myth-item { background: var(--card, #fff); border-radius: 16px; padding: 14px 20px; border: 1px solid #e0c9a6; }
+.myth-item h3 { margin: 0 0 6px; font-size: .8rem; text-transform: uppercase; letter-spacing: .6px; color: var(--maroon); }
+.myth-item p { margin: 0 0 6px; line-height: 1.6; }
+.myth-item .myth-src { margin: 0; font-size: .82rem; opacity: .75; }
+:root[data-theme="night"] .myth-item { background: #2a1220; border-color: #6b4a2b; }
