@@ -194,9 +194,9 @@ def head(title, desc, path, extra=""):
   <meta property="og:description" content="%(d)s">
   <meta property="og:url" content="%(u)s">
   <link rel="icon" href="img/logo-96.jpg" type="image/jpeg"><link rel="apple-touch-icon" href="img/logo-192.png">
-  <link rel="stylesheet" href="css/style.css?v=20261226c">
-  <script src="js/i18n.js?v=20261226c"></script>
-  <script src="js/common.js?v=20261226c"></script>%(x)s
+  <link rel="stylesheet" href="css/style.css?v=20261228a">
+  <script src="js/i18n.js?v=20261228a"></script>
+  <script src="js/common.js?v=20261228a"></script>%(x)s
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "28534f9547704511b624e8828991e6af"}'></script>
   <meta name="google-adsense-account" content="ca-pub-6557393036085106">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6557393036085106" crossorigin="anonymous"></script>
@@ -248,7 +248,9 @@ def thumb(vid, title):
 # ---------------------------------------------------------------- mantra pages
 def mantra_page(m):
     m.setdefault("shared", False)
-    title = "%s Lyrics with Meaning (Hindi and English) | Divine Devotional Chants" % m["en"]
+    title = "%s Lyrics & Meaning | Devotional Chants" % m["en"]
+    if len(title) > 65:  # long shloka names: keep the name first, drop the extra words
+        title = "%s | Devotional Chants" % m["en"]
     path = m["slug"] + ".html"
     out = head(title, m["desc"], path)
     out += NAV % {"cur": ' aria-current="page"'}
@@ -301,7 +303,7 @@ def mantra_page(m):
     out += "      </div>\n    </section>\n"
     out += '    <p class="note"><span class="l-en">The meanings here are short and simple, written in our own words. For deeper understanding or the correct way to chant, please learn from a teacher or elder.</span><span class="l-hi" lang="hi">यहाँ दिए अर्थ संक्षिप्त और सरल हैं, और हमारे अपने शब्दों में लिखे गए हैं। गहरी समझ या सही उच्चारण के लिए कृपया किसी गुरु या बड़े से सीखिए।</span></p>\n'
     out += "  </div>\n</main>\n"
-    out += foot('\n<script src="js/player.js?v=20261226c"></script>')
+    out += foot('\n<script src="js/player.js?v=20261228a"></script>')
     return path, out
 
 
@@ -353,12 +355,12 @@ def text_page(path, title_en, title_hi, desc, sections):
 
 # ---------------------------------------------------------------- vrat and festival pages
 def vrat_scripts():
-    return '\n<script src="js/panchang.js?v=20261226c"></script>\n<script src="js/vrats-data.js?v=20261226c"></script>\n<script src="js/vrat.js?v=20261226c"></script>'
+    return '\n<script src="js/panchang.js?v=20261228a"></script>\n<script src="js/vrats-data.js?v=20261228a"></script>\n<script src="js/vrat.js?v=20261228a"></script>'
 
 
 def vrat_page(v):
     path = v["slug"] + ".html"
-    title = "%s: Date, Puja Vidhi and Mantras | Divine Devotional Chants" % v["en"]
+    title = "%s: Date & Puja Vidhi | Devotional Chants" % v["en"]
     out = head(title, v["desc_en"], path)
     out += NAV % {"cur": ""}
     out += '\n<main>\n  <div class="wrap">\n'
@@ -389,13 +391,13 @@ def vrat_page(v):
     out += '        <a class="chip" href="festivals.html">%s</a>\n      </div>\n    </section>\n' % bi("Full calendar →", "पूरा कैलेंडर →")
     out += '    <p class="note"><span class="l-en">Traditions differ by family and region. This page is a simple guide, not a substitute for advice from your family priest or elders.</span><span class="l-hi" lang="hi">परंपराएँ परिवार और क्षेत्र के अनुसार भिन्न होती हैं। यह पन्ना एक सरल मार्गदर्शिका है, आपके पारिवारिक पंडित या बड़ों की सलाह का विकल्प नहीं।</span></p>\n'
     out += "  </div>\n</main>\n"
-    out += foot(vrat_scripts() + '\n<script src="js/player.js?v=20261226c"></script>')
+    out += foot(vrat_scripts() + '\n<script src="js/player.js?v=20261228a"></script>')
     return path, out
 
 
 def festivals_page():
     path = "festivals.html"
-    out = head("Vrat and Festival Calendar: Ekadashi, Purnima, Pradosh, Diwali | Divine Devotional Chants",
+    out = head("Vrat and Festival Calendar | Devotional Chants",
                "Upcoming Hindu vrat and festival dates: Ekadashi, Purnima, Amavasya, Pradosh, Sankashti, Navratri, Diwali, Holi and more, with simple puja guides and mantras.", path)
     out += NAV % {"cur": ""}
     out += '\n<main>\n  <div class="wrap">\n'
