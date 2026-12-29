@@ -3,6 +3,8 @@
 Uses only the Python standard library. Saves video IDs, titles and dates only.
 """
 import json
+import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -15,10 +17,36 @@ OUT = Path(__file__).resolve().parent.parent / "data" / "videos.json"
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
 
-def main():
+ATTEMPTS = 4
+RETRY_WAITS = [30, 60, 120]  # seconds to wait before attempts 2, 3, 4
+
+
+def fetch_feed():
+    """Fetch the feed, retrying on server errors (5xx) and network errors.
+
+    YouTube sometimes answers 503 for a few minutes. Client errors (4xx) are
+    not retried because retrying them will not help.
+    """
     req = urllib.request.Request(FEED_URL, headers={"User-Agent": "DevotionalSiteUpdater/1.0"})
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        root = ET.fromstring(resp.read())
+    for attempt in range(1, ATTEMPTS + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as err:
+            if err.code < 500 or attempt == ATTEMPTS:
+                raise
+            reason = f"HTTP {err.code}"
+        except (urllib.error.URLError, TimeoutError) as err:
+            if attempt == ATTEMPTS:
+                raise
+            reason = f"network error: {err}"
+        wait = RETRY_WAITS[attempt - 1]
+        print(f"Attempt {attempt} failed ({reason}); retrying in {wait}s.")
+        time.sleep(wait)
+
+
+def main():
+    root = ET.fromstring(fetch_feed())
 
     items = []
     for entry in root.findall("a:entry", NS):
